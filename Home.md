@@ -13,7 +13,7 @@ In the following links you will find the deliverables:
 ### Sprint 4:
 
 SubGroup 1:
-* Juan
+* Juan Martin Santos Ayala (j.santosa)
 * Juan
 * Juan
 
