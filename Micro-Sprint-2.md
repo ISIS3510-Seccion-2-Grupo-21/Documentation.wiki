@@ -1,5 +1,3 @@
-# Micro Sprint 2
-
 ## Problem Selection
 * Problem 1
 * Problem 2
