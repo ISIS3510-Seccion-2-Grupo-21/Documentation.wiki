@@ -1,10 +1,10 @@
 ## Welcome to the Documentation wiki!
 In the following links you will find the deliverables:
 ### Sprint 1:
-* [MS2](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS2)
-* [MS3](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS3)
-* [MS4](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS4)
-* [SPRINT 1](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/Sprint-1)
+* [Micro Sprint 2](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS2)
+* [Micro Sprint 3](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS3)
+* [Micro Sprint 4](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS4)
+* [Sprint 1](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/Sprint-1)
 
 ### Sprint 2:
 
