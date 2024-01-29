@@ -1,4 +1,15 @@
 ## Welcome to the Documentation wiki!
+
+SubGroup 1 (Flutter):
+* Juan Martin Santos Ayala (j.santosa)
+* Juan
+* Juan
+
+SubGroup 2 (Swift):
+* Juan
+* Juan
+* Juan
+
 In the following links you will find the deliverables:
 ### Sprint 1:
 * [Micro Sprint 2](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS2)
@@ -11,14 +22,4 @@ In the following links you will find the deliverables:
 ### Sprint 3:
 
 ### Sprint 4:
-
-SubGroup 1:
-* Juan Martin Santos Ayala (j.santosa)
-* Juan
-* Juan
-
-SubGroup 2:
-* Juan
-* Juan
-* Juan
 
