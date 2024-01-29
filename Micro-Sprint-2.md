@@ -7,7 +7,6 @@
 * Problem 4
 
 ## Interview Structure
-### Questions made and purpose
 
 ## Interview Summary
 
