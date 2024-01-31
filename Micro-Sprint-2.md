@@ -1,4 +1,4 @@
-## Problem Selection
+# Problem Selection
 1. **Campus Interactive map application**
 
 This problem refers to those who struggle when navigating the university and consider that an app with details about the university would be beneficial.
@@ -15,16 +15,28 @@ This problem refers to finding the gastronomic offers near the university. For e
 
 This problem refers to giving and app where students and brigade students interact to give a better and faster service in the university.
 
-## Interview Structure
+# Interview Structure
 
-## Interview Summary
+For all of the interviews it is important to to the following
 
-## Complete Situations
+1. Present yourself
+2. Explain the purpose of the meeting and ask about the consent to record the interview
+3. Can you please introduce yourself and tell us about your background?
+4. Do you reside in Bogotá?
 
-## Journey Maps
+## Interview Structure for problem 1: Campus Interactive map application
+## Interview Structure for problem 2: Recyclable and reusable materials at the university
+## Interview Structure for problem 3: University gastronomic offer
+## Interview Structure for problem 4: Student brigade
 
-## Brainstorm process
+# Interview Summary
 
-## BluePrint Video
+# Complete Situations
+
+# Journey Maps
+
+# Brainstorm process
+
+# BluePrint Video
 
 
