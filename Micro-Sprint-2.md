@@ -1,4 +1,4 @@
-# Problem Selection
+# Problems Selected
 1. **Campus Interactive map application**
 
 This problem refers to those who struggle when navigating the university and consider that an app with details about the university would be beneficial.
