@@ -47,6 +47,96 @@ The interview will have the following questions:
 
 # Complete Situations
 
+## Interview 1
+
+Interviewer: Juan Martin Santos
+
+Interviewee: Alejandro
+
+[link interview 1](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Entrevista%20Alejandor%20Brigadista.m4a)
+
+| Situation  | What? | How? | Why? | Who? |
+| ---------- |:-----:|:----:|:----:|:----:|
+| sit 1 | what 1 | how 1 | why 1 | who 1 |
+| sit 2 | what 2 | how 2 | why 2 | who 2 |
+| sit 3 | what 3 | how 3 | why 3 | who 3 |
+| sit 4 | what 4 | how 4 | why 4 | who 4 |
+
+## Interview 2
+
+Interviewer:
+
+Interviewee:
+
+[link interview 2]()
+
+| Situation  | What? | How? | Why? | Who? |
+| ---------- |:-----:|:----:|:----:|:----:|
+| sit 1 | what 1 | how 1 | why 1 | who 1 |
+| sit 2 | what 2 | how 2 | why 2 | who 2 |
+| sit 3 | what 3 | how 3 | why 3 | who 3 |
+| sit 4 | what 4 | how 4 | why 4 | who 4 |
+
+## Interview 3
+
+Interviewer:
+
+Interviewee:
+
+[link interview 3]()
+
+| Situation  | What? | How? | Why? | Who? |
+| ---------- |:-----:|:----:|:----:|:----:|
+| sit 1 | what 1 | how 1 | why 1 | who 1 |
+| sit 2 | what 2 | how 2 | why 2 | who 2 |
+| sit 3 | what 3 | how 3 | why 3 | who 3 |
+| sit 4 | what 4 | how 4 | why 4 | who 4 |
+
+## Interview 4
+
+Interviewer:
+
+Interviewee:
+
+[link interview 4]()
+
+| Situation  | What? | How? | Why? | Who? |
+| ---------- |:-----:|:----:|:----:|:----:|
+| sit 1 | what 1 | how 1 | why 1 | who 1 |
+| sit 2 | what 2 | how 2 | why 2 | who 2 |
+| sit 3 | what 3 | how 3 | why 3 | who 3 |
+| sit 4 | what 4 | how 4 | why 4 | who 4 |
+
+## Interview 5
+
+Interviewer:
+
+Interviewee:
+
+[link interview 5]()
+
+| Situation  | What? | How? | Why? | Who? |
+| ---------- |:-----:|:----:|:----:|:----:|
+| sit 1 | what 1 | how 1 | why 1 | who 1 |
+| sit 2 | what 2 | how 2 | why 2 | who 2 |
+| sit 3 | what 3 | how 3 | why 3 | who 3 |
+| sit 4 | what 4 | how 4 | why 4 | who 4 |
+
+## Interview 6
+
+Interviewer:
+
+Interviewee:
+
+[link interview 6]()
+
+| Situation  | What? | How? | Why? | Who? |
+| ---------- |:-----:|:----:|:----:|:----:|
+| sit 1 | what 1 | how 1 | why 1 | who 1 |
+| sit 2 | what 2 | how 2 | why 2 | who 2 |
+| sit 3 | what 3 | how 3 | why 3 | who 3 |
+| sit 4 | what 4 | how 4 | why 4 | who 4 |
+
 # Journey Maps
 
 # Brainstorm process
