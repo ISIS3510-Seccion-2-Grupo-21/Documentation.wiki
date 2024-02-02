@@ -27,7 +27,21 @@ For all of the interviews it is important to to the following
 ## Interview Structure for problem 1: Campus Interactive map application
 ## Interview Structure for problem 2: Recyclable and reusable materials at the university
 ## Interview Structure for problem 3: University gastronomic offer
+
 ## Interview Structure for problem 4: Student brigade
+The interview will have the following questions:
+
+5. How is the process to become a brigadier at the university? Is there a specific course or training involved?
+6. Have you ever been involved in an emergency situation within or outside the university?
+> How is the communication process to identify when someone needs assistance at the university?
+7. How efficient is this communication method within the university?
+8. Do you think there could be a better communication source for these cases?
+9. Do you think creating an application to directly connect students and brigade students would be a good solution?
+10. What do you consider to be the most important features for such an application?
+> What protocols need to be followed to request the assistance of a brigadista?
+11. In your opinion, what would be the most valuable functionality for the application?
+12. Do you believe this application would improve the way brigade students provide their services?
+
 
 # Interview Summary
 
