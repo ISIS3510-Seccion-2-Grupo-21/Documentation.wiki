@@ -12,9 +12,9 @@ SubGroup 2 (Swift):
 
 In the following links you will find the deliverables:
 ### Sprint 1:
-* [Micro Sprint 2](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS2)
-* [Micro Sprint 3](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS3)
-* [Micro Sprint 4](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/MS4)
+* [Micro Sprint 2](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/Micro-Sprint-2)
+* [Micro Sprint 3](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/Micro-Sprint-3)
+* [Micro Sprint 4](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/Micro-Sprint-4)
 * [Sprint 1](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/Sprint-1)
 
 ### Sprint 2:
