@@ -6,7 +6,7 @@ SubGroup 1 (Flutter):
 * Nicole Murillo Fonseca (n.murillof)
 
 SubGroup 2 (Swift):
-* Juan
+* Santiago Latorre Munar (s.latorre)
 * Juan
 * Juan
 
