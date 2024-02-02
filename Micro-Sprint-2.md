@@ -36,6 +36,18 @@ For all of the interviews it is important to to the following
 # Journey Maps
 
 # Brainstorm process
+On February 1st, our team meet focused on talking about prevalent issues, specifically the one related to Student Brigade matter. This particular challenge involves the creation of an interactive application facilitating seamless communication between students and brigade members to enhance service efficiency within the university. We started at 7:00 pm, the meeting developed through various phases, having extensive discussion and decisive moments:
+
+Firstly, we took 15 minutes exploring the identified problems and insights from interviews. During this stage, we defined our that our efforts will be focused on the Student Brigade issue.
+
+Subsequently, 10 minutes were dedicated to clarifying the complexities of the brainstorming process
+
+A robust 30-minute brainstorming session took place, during which we generated a lot of of ideas associated with the chosen problem. The emphasis was on capturing diverse perspectives and innovative solutions.
+Following the ideation phase, we systematically categorized each idea into specific groups: the most rational, the most likely to delight, the Darling, and the long shot.
+
+We participated in an insightful discussion to refine and converge the ideas. This collaborative effort aimed to make the concepts more pragmatic and achievable. As the meeting drew to a close, a collective agreement was reached, and the most viable solution was the following: the development of an application accessible to the entire university community. This app would function as a platform for reporting emergencies, facilitating communication with brigade members for specific needs, and disseminating information on safety guidelines and university-specific MAAD (Spanish acronym for “maltrato, acoso, amenaza, discriminación, violencia sexual o de género”).
+
+This meeting marked a significant step forward, laying the groundwork for an innovative solution to address the challenges posed by the Student Brigade matter.
 
 # BluePrint Video
 
