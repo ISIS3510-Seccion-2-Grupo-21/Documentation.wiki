@@ -47,6 +47,8 @@ Following the ideation phase, we systematically categorized each idea into speci
 
 We participated in an insightful discussion to refine and converge the ideas. This collaborative effort aimed to make the concepts more pragmatic and achievable. As the meeting drew to a close, a collective agreement was reached, and the most viable solution was the following: the development of an application accessible to the entire university community. This app would function as a platform for reporting emergencies, facilitating communication with brigade members for specific needs, and disseminating information on safety guidelines and university-specific MAAD (Spanish acronym for “maltrato, acoso, amenaza, discriminación, violencia sexual o de género”).
 
+![Brainstorm board](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Brainstorm.png)
+
 This meeting marked a significant step forward, laying the groundwork for an innovative solution to address the challenges posed by the Student Brigade matter.
 
 # BluePrint Video
