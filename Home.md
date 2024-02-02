@@ -2,7 +2,7 @@
 
 SubGroup 1 (Flutter):
 * Juan Martin Santos Ayala (j.santosa)
-* Juan
+* Juan Camilo Bonet De Vivero (j.bonet)
 * Juan
 
 SubGroup 2 (Swift):
