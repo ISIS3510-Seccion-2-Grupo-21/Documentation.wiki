@@ -50,8 +50,7 @@ This problem refers to giving and app where students and brigade students intera
 | 3. What kind of features do you want to see in this application | Determine what features are essential to have. | 
 | 4. Do you think this application could be useful? | Understand what could make the application more useful.| 
 | 5. To what kinds of people would the application be most useful.?| See whether the interviewee considers themselves the target audience for the application, or who they perceive the target audience to be. | 
-| 6. What problems do you think this application solves?
-| Figure out what the interviewee thinks is the underlying problem that needs to be solved.| 
+| 6. What problems do you think this application solves? | Figure out what the interviewee thinks is the underlying problem that needs to be solved.| 
 
 
 ## Interview structure for problem 2: Recyclable and reusable materials at the university
