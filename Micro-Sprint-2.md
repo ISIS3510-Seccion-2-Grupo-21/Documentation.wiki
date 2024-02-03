@@ -1,4 +1,4 @@
-# Problems Selected
+# Problems selected
 1. **Campus Interactive map application**
 
 This problem refers to those who struggle when navigating the university and consider that an app with details about the university would be beneficial.
@@ -15,10 +15,10 @@ This problem refers to finding the gastronomic offers near the university. For e
 
 This problem refers to giving and app where students and brigade students interact to give a better and faster service in the university.
 
-# Interview Structure
+# Interview structure
 
 
-## Interview Structure for problem 1: Campus interactive map application
+## Interview structure for problem 1: Campus interactive map application
 
 **Interview structure 1: Nicole Murillo**
 
@@ -40,9 +40,9 @@ This problem refers to giving and app where students and brigade students intera
 | 14. What would be the most significant benefit you expect to gain from an app that integrates all this information about the campus?|Pinpoint the primary value proposition for the interviewee, helping to emphasize key features during the app development. | 
 | 15. Can you identify any other unmentioned needs that an app of this nature could address to improve the university experience?| Uncover additional user needs and requirements that may not have been explicitly addressed, contributing to a more comprehensive understanding of potential features.| 
 
-## Interview Structure for problem 2: Recyclable and reusable materials at the university
+## Interview structure for problem 2: Recyclable and reusable materials at the university
 
-**Interview Structure: Santiago Latorre**
+**Santiago Latorre**
 
 | Question  | Purpose | 
 | ---------- |----------|
@@ -55,9 +55,12 @@ This problem refers to giving and app where students and brigade students intera
 | 7.  In case you have, what did you do?|Follow up question regarding difficulties using nowadays alternatives. Understand how these obstacles affect the user, and if it is a problem worth solving. |
 | 8.  Do you think you would feel more motivated to recycle if you understood the best practices and had an efficient way of looking up for information related to recycling?| Propose a possible solution and inquire if it would relieve those pain points that users currently have|
 
-## Interview Structure for problem 3: University gastronomic offer
+## Interview structure for problem 3: University gastronomic offer
 
-## Interview Structure for problem 4: Student brigade
+## Interview structure for problem 4: Student brigade
+
+**Juan Martin Santos**
+
 The interview will have the following questions:
 
 5. How is the process to become a brigadier at the university? Is there a specific course or training involved?
@@ -72,9 +75,9 @@ The interview will have the following questions:
 12. Do you believe this application would improve the way brigade students provide their services?
 
 
-# Interview Summary
+# Interview summary
 
-# Complete Situations
+# Complete situations
 
 ## Interview 1: Student brigade
 
@@ -166,7 +169,7 @@ Interviewee:
 | 3 | what 3 | how 3 | why 3 | who 3 |
 |  4 | what 4 | how 4 | why 4 | who 4 |
 
-# Journey Maps
+# Journey maps
 
 # Brainstorm process
 On February 1st, our team meet focused on talking about prevalent issues, specifically the one related to Student Brigade matter. This particular challenge involves the creation of an interactive application facilitating seamless communication between students and brigade members to enhance service efficiency within the university. We started at 7:00 pm, the meeting developed through various phases, having extensive discussion and decisive moments:
@@ -184,6 +187,8 @@ We participated in an insightful discussion to refine and converge the ideas. Th
 
 This meeting marked a significant step forward, laying the groundwork for an innovative solution to address the challenges posed by the Student Brigade matter.
 
-# BluePrint Video
+# BluePrint video
+
+Mockup:
 
 
