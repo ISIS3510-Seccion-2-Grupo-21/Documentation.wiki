@@ -108,9 +108,10 @@ Interviewee: Mariana Díaz
 | Situation  | What? | How? | Why? | Who? |
 | ---------- |:-----:|:----:|:----:|:----:|
 | sit 1 | As a newcomer the interviewee found it challenging to locate specific buildings and classrooms. | It was a distressing and difficult situation resulting in occasional tardiness.  | The buildings were scarred around the campus and the classrooms were difficult to find.  | Mariana Díaz |
-| sit 2 | what 2 | how 2 | why 2 | Mariana Díaz |
-| sit 3 | what 3 | how 3 | why 3 | Mariana Díaz |
-| sit 4 | what 4 | how 4 | why 4 | Mariana Díaz |
+| sit 2 | The interviewee is in eighth semester but expresses is challenging to find classrooms she has never have class. | She struggles with this and usually turns to friends or "monitos" for directions. At times, even her friends seek her assistance in locating a classroom, and she finds herself unable to provide the necessary guidance. | She doesn't know the pathway to the specific classroom in some buildings.  | Mariana Díaz |
+| sit 3 | She primarily searches for restaurants near the university since the ones she is familiar with predominantly consist of fast-food establishments. | Through Instagram and friends. | To be able to eat more nutritious and healthy options. | Mariana Díaz |
+| sit 4 | The majority of notifications regarding events on the university campus are sent through email, leading to a lack of awareness among individuals. | 
+Notifications often end up in the junk email folder or become lost amid the vast quantity of other emails. | University emails provide advance notice of upcoming events, yet there is currently no effective method for students to receive real-time updates about ongoing activities on campus. | Mariana Díaz |
 
 ## Interview 3
 
