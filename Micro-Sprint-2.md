@@ -29,7 +29,7 @@ For all of the interviews it is important to to the following
 **Interview structure 1: Nicole Murillo Fonseca**
 
 | Question  | Purpose | 
-| ---------- |:-----:|
+| ---------- |----------|
 | 1. What si your full name? | To establish the identity of the interviewee. | 
 | 2. What is your age? | To gather demographic information about the interviewee, which can be useful for understanding the target user group. | 
 | 3. In which academic program are you currently enrolled? | To determine the academic background of the interviewee and tailor questions based on their specific experiences and needs.| 
