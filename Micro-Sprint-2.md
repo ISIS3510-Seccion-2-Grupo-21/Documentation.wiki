@@ -44,8 +44,7 @@ This problem refers to giving and app where students and brigade students intera
 
 | Question  | Purpose | 
 | ---------- |----------|
-| 1. Could you introduce yourself?
- | Learn about the background of the interviewee | 
+| 1. Could you introduce yourself? | Learn about the background of the interviewee | 
 | 2. Do you see yourself using this application? Why or why not | Figure out what could be issues that can become barriers to the use of the application. | 
 | 3. What kind of features do you want to see in this application | Determine what features are essential to have. | 
 | 4. Do you think this application could be useful? | Understand what could make the application more useful.| 
