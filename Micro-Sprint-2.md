@@ -85,7 +85,7 @@ Interviewer: Juan Martin Santos
 
 Interviewee: Alejandro
 
-[link interview 1](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Entrevista%20Alejandor%20Brigadista.m4a)
+[Link interview 1](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Entrevista%20Alejandor%20Brigadista.m4a)
 
 | Situation  | What? | How? | Why? | Who? |
 | :--------: |-----|----|----|----|
@@ -100,7 +100,7 @@ Interviewer: Nicole Murillo
 
 Interviewee: Mariana Díaz
 
-[link interview 2](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Interview%20-%20Interactive%20Map%20-%20Nicole%20Murillo.mp3)
+[Link interview 2](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Interview%20-%20Interactive%20Map%20-%20Nicole%20Murillo.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
 | :----------: |-----|----|----|----|
@@ -115,7 +115,7 @@ Interviewer: Juan Camilo Bonet
 
 Interviewee: Mariana Bonet
 
-[link interview 3](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/interview_interactive_map.mp3)
+[Link interview 3](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/interview_interactive_map.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
 | :----------: |-----|----|----|----|
@@ -130,7 +130,7 @@ Interviewer: Santiago Latorre
 
 Interviewee: Juan Felipe García
 
-[link interview 4](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Recycling%20Interview.mp3)
+[Link interview 4](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Recycling%20Interview.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
 | :----------: |-----|----|----|----|
@@ -145,7 +145,7 @@ Interviewer:
 
 Interviewee:
 
-[link interview 5]()
+[Link interview 5]()
 
 | Situation  | What? | How? | Why? | Who? |
 | :----------: |-----|----|----|----|
@@ -160,7 +160,7 @@ Interviewer:
 
 Interviewee:
 
-[link interview 6]()
+[Link interview 6]()
 
 | Situation  | What? | How? | Why? | Who? |
 | :----------: |-----|----|----|----|
