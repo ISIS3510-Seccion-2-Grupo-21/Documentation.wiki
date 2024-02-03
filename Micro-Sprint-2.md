@@ -129,11 +129,11 @@ Interviewee: Mariana Bonet
 
 ## Interview 4
 
-Interviewer:
+Interviewer: Santiago Latorre
 
-Interviewee:
+Interviewee: Juan Felipe García
 
-[link interview 4]()
+[link interview 4](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Recycling Interview.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
 | ---------- |:-----:|:----:|:----:|:----:|
