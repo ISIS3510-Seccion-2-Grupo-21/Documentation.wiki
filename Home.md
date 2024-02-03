@@ -7,7 +7,7 @@ SubGroup 1 (Flutter):
 
 SubGroup 2 (Swift):
 * Santiago Latorre Munar (s.latorre)
-* Juan
+* Juan Sebastian Ibañez capacho (j.ibanezc)
 * Juan
 
 In the following links you will find the deliverables:
