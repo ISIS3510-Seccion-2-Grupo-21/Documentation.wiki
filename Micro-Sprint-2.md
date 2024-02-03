@@ -19,11 +19,6 @@ This problem refers to giving and app where students and brigade students intera
 
 For all of the interviews it is important to to the following
 
-1. Present yourself
-2. Explain the purpose of the meeting and ask about the consent to record the interview
-3. Can you please introduce yourself and tell us about your background?
-4. Do you reside in Bogotá?
-
 ## Interview Structure for problem 1: Campus Interactive map application
 
 **Interview structure 1: Nicole Murillo**
@@ -82,7 +77,7 @@ The interview will have the following questions:
 
 # Complete Situations
 
-## Interview 1
+## Interview 1: Student brigade
 
 Interviewer: Juan Martin Santos
 
@@ -97,7 +92,7 @@ Interviewee: Alejandro
 | 3 | The participant aknowledge the preparation of the students | He is part of the team in charge of training the new members and expresses that is a ver meticulous procedure | The university want that the brigade teams are well prepared | Alejandro, a student brigadier |
 | 4 | The participant express that a an ap would be a good solution | By improving the communication system and updating the state of the emegency | The service given by the student brigade would be better | Alejandro, a student brigadier |
 
-## Interview 2
+## Interview 2: Interactive map
 
 Interviewer: Nicole Murillo
 
@@ -112,7 +107,7 @@ Interviewee: Mariana Díaz
 |3 | She primarily searches for restaurants near the university since the ones she is familiar with predominantly consist of fast-food establishments. |Through Instagram and friends.| To be able to eat more nutritious and healthy options.| Mariana Díaz |
 | 4 | The majority of notifications regarding events on the university campus are sent through email, leading to a lack of awareness among individuals. |Notifications often end up in the junk email folder or become lost amid the vast quantity of other emails.| University emails provide advance notice of upcoming events, yet there is currently no effective method for students to receive real-time updates about ongoing activities on campus. | Mariana Díaz |
 
-## Interview 3
+## Interview 3: Interactive map
 
 Interviewer: Juan Camilo Bonet
 
