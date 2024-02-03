@@ -19,6 +19,13 @@ This problem refers to giving and app where students and brigade students intera
 
 ## Interview Structure for problem 1: Campus Interactive map application
 
+For all of the interviews it is important to to the following
+
+1. Present yourself
+2. Explain the purpose of the meeting and ask about the consent to record the interview
+3. Can you please introduce yourself and tell us about your background?
+4. Do you reside in Bogotá?
+
 **Interview structure 1: Nicole Murillo**
 
 | Question  | Purpose | 
