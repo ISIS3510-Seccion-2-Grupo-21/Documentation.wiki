@@ -93,10 +93,10 @@ Interviewee: Mariana Díaz
 
 | Situation  | What? | How? | Why? | Who? |
 | ---------- |:-----:|:----:|:----:|:----:|
-| sit 1 | what 1 | how 1 | why 1 | who 1 |
-| sit 2 | what 2 | how 2 | why 2 | who 2 |
-| sit 3 | what 3 | how 3 | why 3 | who 3 |
-| sit 4 | what 4 | how 4 | why 4 | who 4 |
+| sit 1 | As a newcomer the interviewee found it challenging to locate specific buildings and classrooms. | It was a distressing and difficult situation resulting in occasional tardiness.  | The buildings were scarred around the campus and the classrooms were difficult to find.  | Mariana Díaz |
+| sit 2 | what 2 | how 2 | why 2 | Mariana Díaz |
+| sit 3 | what 3 | how 3 | why 3 | Mariana Díaz |
+| sit 4 | what 4 | how 4 | why 4 | Mariana Díaz |
 
 ## Interview 3
 
