@@ -189,6 +189,6 @@ This meeting marked a significant step forward, laying the groundwork for an inn
 
 # BluePrint video
 
-Mockup:
+[Mockup](https://www.figma.com/file/f9ZBFD5KtC0GGBe45TtDnY/Mockup-Student-Brigade?type=design&node-id=0%3A1&mode=design&t=ArK36hGHHTCpc5lL-1)
 
 
