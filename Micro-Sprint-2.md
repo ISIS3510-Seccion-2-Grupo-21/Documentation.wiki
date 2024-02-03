@@ -186,6 +186,7 @@ Interviewee: Santiago Perez
 
 # Journey maps
 ![Recycling journey map](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Journey%20Map%20Recyclable%20and%20reusable%20materials%20at%20the%20university.png)
+![Brigade journey map](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/journey_map_brigade.png)
 # Brainstorm process
 On February 1st, our team meet focused on talking about prevalent issues, specifically the one related to Student Brigade matter. This particular challenge involves the creation of an interactive application facilitating seamless communication between students and brigade members to enhance service efficiency within the university. We started at 7:00 pm, the meeting developed through various phases, having extensive discussion and decisive moments:
 
