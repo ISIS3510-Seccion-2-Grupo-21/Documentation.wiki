@@ -57,6 +57,22 @@ This problem refers to giving and app where students and brigade students intera
 
 ## Interview structure for problem 3: University gastronomic offer
 
+
+
+**Interview Structure: Sebastian Ibañez**
+
+| Question  | Purpose | 
+| ---------- |----------|
+| 1. hello, what is your name? | Establish the identity of the interviewee, collect demographic data. | 
+| 2. how is your experience with the gastronomic offer around the university? | Determine the position of the interviewee to the topic, understand if for him this is a real-world problem / situation | 
+| 3. What is an important condition for you to consume in some place ? | Determine what characteristics are important to the interviewee in a restaurant. | 
+| 4. which type of food is your favorite? | to go deeper into the interviewee's tastes.| 
+| 5. Do you often consume pasta near the university?| to be able to define in which usually manages to eat, if it is more for taste. | 
+| 6. what features would you want in an app that recommends restaurants?| to find out what the interviewee wants when looking for a place to eat..| 
+| 7. if one of the features is see the prices or know how nutritious it is ?|to confirm if some innovative functionalities can be important in the application. |
+| 8.  considering that you are a student who has a business venture within the university, would you like to appear in this app?| Propose to the interviewee to analyse the other side of the aplication besides to be a consumer to be a seller.|
+
+
 ## Interview structure for problem 4: Student brigade
 
 **Juan Martin Santos**
