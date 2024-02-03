@@ -17,7 +17,6 @@ This problem refers to giving and app where students and brigade students intera
 
 # Interview Structure
 
-For all of the interviews it is important to to the following
 
 ## Interview Structure for problem 1: Campus Interactive map application
 
