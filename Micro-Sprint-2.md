@@ -18,7 +18,7 @@ This problem refers to giving and app where students and brigade students intera
 # Interview Structure
 
 
-## Interview Structure for problem 1: Campus Interactive map application
+## Interview Structure for problem 1: Campus interactive map application
 
 **Interview structure 1: Nicole Murillo**
 
@@ -85,13 +85,13 @@ Interviewee: Alejandro
 [link interview 1](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Entrevista%20Alejandor%20Brigadista.m4a)
 
 | Situation  | What? | How? | Why? | Who? |
-| :--------: |:-----:|:----:|:----:|:----:|
+| :--------: |-----|----|----|----|
 | 1 | The participant notices a complex set of procedures and protocols in place during emergencies | The participant describes the amount of people that are called when an emergency happens before a student brigade memeber is requested | The communication should be the fastest given an emergency | Alejandro, a student brigadier |
 | 2 | The participant notices the lack of resources to comunicate with them | He explains how there is just one radio for 150 members of the student brigade | The participant stresses the importance of immediate collaboration | Alejandro, a student brigadier |
 | 3 | The participant aknowledge the preparation of the students | He is part of the team in charge of training the new members and expresses that is a ver meticulous procedure | The university want that the brigade teams are well prepared | Alejandro, a student brigadier |
 | 4 | The participant express that a an ap would be a good solution | By improving the communication system and updating the state of the emegency | The service given by the student brigade would be better | Alejandro, a student brigadier |
 
-## Interview 2: Interactive map
+## Interview 2: Campus interactive map application
 
 Interviewer: Nicole Murillo
 
@@ -106,7 +106,7 @@ Interviewee: Mariana Díaz
 |3 | She primarily searches for restaurants near the university since the ones she is familiar with predominantly consist of fast-food establishments. |Through Instagram and friends.| To be able to eat more nutritious and healthy options.| Mariana Díaz |
 | 4 | The majority of notifications regarding events on the university campus are sent through email, leading to a lack of awareness among individuals. |Notifications often end up in the junk email folder or become lost amid the vast quantity of other emails.| University emails provide advance notice of upcoming events, yet there is currently no effective method for students to receive real-time updates about ongoing activities on campus. | Mariana Díaz |
 
-## Interview 3: Interactive map
+## Interview 3: Campus interactive map application
 
 Interviewer: Juan Camilo Bonet
 
@@ -115,7 +115,7 @@ Interviewee: Mariana Bonet
 [link interview 3](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/interview_interactive_map.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
-| ---------- |:-----:|:----:|:----:|:----:|
+| ---------- |-----|----|----|----|
 | 1 | People navigate the university | In an inefficient way | The current university map is hard to read and follow | Students, especially first semester students |
 | 2 | People want to find places to eat | Usually they go to the same places | Because they are unaware of all the restaurants that are available | All students and even faculty members |
 | 3 | People are unhappy because they go to crowded places | They go to places to eat without knowing how busy they are | Because they are unable to check how crowded a place is | All university members |
@@ -130,11 +130,11 @@ Interviewee: Juan Felipe García
 [link interview 4](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Recycling%20Interview.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
-| ---------- |:-----:|:----:|:----:|:----:|
-| sit 1 | what 1 | how 1 | why 1 | who 1 |
-| sit 2 | what 2 | how 2 | why 2 | who 2 |
-| sit 3 | what 3 | how 3 | why 3 | who 3 |
-| sit 4 | what 4 | how 4 | why 4 | who 4 |
+| :----------: |-----|----|----|----|
+| 1 | what 1 | how 1 | why 1 | who 1 |
+|  2 | what 2 | how 2 | why 2 | who 2 |
+| 3 | what 3 | how 3 | why 3 | who 3 |
+|  4 | what 4 | how 4 | why 4 | who 4 |
 
 ## Interview 5
 
@@ -145,11 +145,11 @@ Interviewee:
 [link interview 5]()
 
 | Situation  | What? | How? | Why? | Who? |
-| ---------- |:-----:|:----:|:----:|:----:|
-| sit 1 | what 1 | how 1 | why 1 | who 1 |
-| sit 2 | what 2 | how 2 | why 2 | who 2 |
-| sit 3 | what 3 | how 3 | why 3 | who 3 |
-| sit 4 | what 4 | how 4 | why 4 | who 4 |
+| :----------: |-----|----|----|----|
+| 1 | what 1 | how 1 | why 1 | who 1 |
+|  2 | what 2 | how 2 | why 2 | who 2 |
+| 3 | what 3 | how 3 | why 3 | who 3 |
+|  4 | what 4 | how 4 | why 4 | who 4 |
 
 ## Interview 6
 
@@ -160,11 +160,11 @@ Interviewee:
 [link interview 6]()
 
 | Situation  | What? | How? | Why? | Who? |
-| ---------- |:-----:|:----:|:----:|:----:|
-| sit 1 | what 1 | how 1 | why 1 | who 1 |
-| sit 2 | what 2 | how 2 | why 2 | who 2 |
-| sit 3 | what 3 | how 3 | why 3 | who 3 |
-| sit 4 | what 4 | how 4 | why 4 | who 4 |
+| :----------: |-----|----|----|----|
+| 1 | what 1 | how 1 | why 1 | who 1 |
+|  2 | what 2 | how 2 | why 2 | who 2 |
+| 3 | what 3 | how 3 | why 3 | who 3 |
+|  4 | what 4 | how 4 | why 4 | who 4 |
 
 # Journey Maps
 
