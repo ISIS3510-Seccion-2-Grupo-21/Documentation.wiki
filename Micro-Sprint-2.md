@@ -26,7 +26,7 @@ For all of the interviews it is important to to the following
 
 ## Interview Structure for problem 1: Campus Interactive map application
 
-###Interview structure 1: Nicole Murillo Fonseca
+**Interview structure 1: Nicole Murillo Fonseca**
 
 | Question  | Purpose | 
 | ---------- |:-----:|
