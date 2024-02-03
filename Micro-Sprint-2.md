@@ -93,11 +93,11 @@ Interviewee: Mariana Díaz
 
 ## Interview 3
 
-Interviewer:
+Interviewer: Juan Camilo Bonet
 
-Interviewee:
+Interviewee: Mariana Bonet
 
-[link interview 3]()
+[link interview 3](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/interview_interactive_map.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
 | ---------- |:-----:|:----:|:----:|:----:|
