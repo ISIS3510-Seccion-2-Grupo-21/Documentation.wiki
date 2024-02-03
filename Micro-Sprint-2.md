@@ -101,10 +101,10 @@ Interviewee: Mariana Bonet
 
 | Situation  | What? | How? | Why? | Who? |
 | ---------- |:-----:|:----:|:----:|:----:|
-| sit 1 | what 1 | how 1 | why 1 | who 1 |
-| sit 2 | what 2 | how 2 | why 2 | who 2 |
-| sit 3 | what 3 | how 3 | why 3 | who 3 |
-| sit 4 | what 4 | how 4 | why 4 | who 4 |
+| 1 | People navigate the university | In an inefficient way | The current university map is hard to read and follow | Students, especially first semester students |
+| 2 | People want to find places to eat | Usually they go to the same places | Because they are unaware of all the restaurants that are available | All students and even faculty members |
+| 3 | People are unhappy because they go to crowded places | They go to places to eat without knowing how busy they are | Because they are unable to check how crowded a place is | All university members |
+| 4 | People don’t explore and discover new places | By going to the same places to eat every time | It is hard to find new places | All university members |
 
 ## Interview 4
 
