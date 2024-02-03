@@ -118,7 +118,7 @@ Interviewee: Mariana Bonet
 [link interview 3](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/interview_interactive_map.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
-| ---------- |-----|----|----|----|
+| :----------: |-----|----|----|----|
 | 1 | People navigate the university | In an inefficient way | The current university map is hard to read and follow | Students, especially first semester students |
 | 2 | People want to find places to eat | Usually they go to the same places | Because they are unaware of all the restaurants that are available | All students and even faculty members |
 | 3 | People are unhappy because they go to crowded places | They go to places to eat without knowing how busy they are | Because they are unable to check how crowded a place is | All university members |
@@ -189,6 +189,6 @@ This meeting marked a significant step forward, laying the groundwork for an inn
 
 # BluePrint video
 
-[Mockup](https://www.figma.com/file/f9ZBFD5KtC0GGBe45TtDnY/Mockup-Student-Brigade?type=design&node-id=0%3A1&mode=design&t=ArK36hGHHTCpc5lL-1)
+[Mockup in Figma](https://www.figma.com/file/f9ZBFD5KtC0GGBe45TtDnY/Mockup-Student-Brigade?type=design&node-id=0%3A1&mode=design&t=ArK36hGHHTCpc5lL-1)
 
 
