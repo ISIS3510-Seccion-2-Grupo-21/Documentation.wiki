@@ -19,7 +19,7 @@ This problem refers to giving and app where students and brigade students intera
 
 ## Interview Structure for problem 1: Campus Interactive map application
 
-**Interview structure 1: Nicole Murillo Fonseca**
+**Interview structure 1: Nicole Murillo**
 
 | Question  | Purpose | 
 | ---------- |----------|
@@ -78,11 +78,11 @@ Interviewee: Alejandro
 
 ## Interview 2
 
-Interviewer:
+Interviewer: Nicole Murillo
 
-Interviewee:
+Interviewee: Mariana Díaz
 
-[link interview 2]()
+[link interview 2](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Interview%20-%20Interactive%20Map%20-%20Nicole%20Murillo.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
 | ---------- |:-----:|:----:|:----:|:----:|
