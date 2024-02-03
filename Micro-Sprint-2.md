@@ -172,18 +172,18 @@ Interviewee:
 
 ## Interview 6
 
-Interviewer:
+Interviewer: Juan Sebastian Ibañez Capacho
 
-Interviewee:
+Interviewee: Santiago Perez
 
-[Link interview 6]()
+[Link interview 6](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/interview_gastronomic_offer.mp4)
 
 | Situation  | What? | How? | Why? | Who? |
 | :----------: |-----|----|----|----|
-| 1 | what 1 | how 1 | why 1 | who 1 |
-|  2 | what 2 | how 2 | why 2 | who 2 |
-| 3 | what 3 | how 3 | why 3 | who 3 |
-|  4 | what 4 | how 4 | why 4 | who 4 |
+| 1 | around the university there is a great variety of food and many times many students do not know what gastronomic offer there is near and inside the university | students have been going to each restaurant to get to know the offer and the type of food they have, also they have been guided by the recommendations of their friends. | sometimes he spends a lot of time near the university and has not had the time to cook so he chooses to go to restaurants near the university to save time and treat himself. |the interviewee was Santiago Perez, a student at the University of the Andes, he is in his sixth semester of biomedical engineering. Santiago is from Cucuta and has lived near the university all his time at university. Santiago has visited a lot of restaurants around the university. Santiago has seen a good variety of types of restaurants such as Italian food, fast food, homemade food. |
+|  2 | : find a restaurant with their favorite type of food. |most of the students try to find the restaurants of their favorite food on the internet and if they manage to find one near the university they prefer a domicile or eat something else. | students sometimes want to vary and have a more varied gastronomic offer so they decide to look for them. |in our case santiago perez is a biomedical engineering student from university of Andes who loves pasta and near the university he has only been able to find one italian place.|
+| 3 | : using some food applications are complicated. | : for some students, using these apps where they show you restaurants is not very intuitive. | because sometimes the restaurant information is out of date and the search is very time consuming. | the students of the university. |
+|  4 | how an app can help students selling products near the university. | helping these students should be a very good functionality of the application, where they can write down the places they go to, make previous orders, see the offer and variety they have, and in which schedules they are available. | because these students are part of the gastronomic offer around the university maybe they don’t offer a fully lunch, but they offer some things that are interesting. |  all the students that offer food within the university or those who already have small businesses such as the interviewed Santiago Perez. |
 
 # Journey maps
 
