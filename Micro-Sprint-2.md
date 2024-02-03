@@ -47,6 +47,20 @@ For all of the interviews it is important to to the following
 | 15. Can you identify any other unmentioned needs that an app of this nature could address to improve the university experience?| Uncover additional user needs and requirements that may not have been explicitly addressed, contributing to a more comprehensive understanding of potential features.| 
 
 ## Interview Structure for problem 2: Recyclable and reusable materials at the university
+
+**Interview Structure: Santiago Latorre**
+
+| Question  | Purpose | 
+| ---------- |----------|
+| 1. Can you present yourself? | Establish the identity of the interviewee, collect demographic data. | 
+| 2. 1.	What is your position regarding recycling, is it important or it is not important? | Determine the position of the interviewee to the topic, understand if for him this is a real-world problem / situation | 
+| 3. 2.	Do you recycle often? | Determine the level of familiarity of the person to the main topic and establish if said topic is an important part of his daily routine. | 
+| Have you seen the recycling bins located in some buildings in the university?| Assess the interviewee's level of familiarity with the tools / alternatives the university provides at the moment.| 
+| 5. Do you think they clearly portrait where each kind of disposal should go?| Inquire about the relation that the interviewee has with the current solution. Understand if he is satisfied or if he sees room for improvements. | 
+| 6. Have you ever felt confused regarding in which bin you should throw the trash?| Inquire about possible difficulties / pain points that the interviewee faces when making use of the alternative currently.| 
+| 7.  In case you have, what did you do?|Follow up question regarding difficulties using nowadays alternatives. Understand how these obstacles affect the user, and if it is a problem worth solving. |
+| 8.  Do you think you would feel more motivated to recycle if you understood the best practices and had an efficient way of looking up for information related to recycling?| Propose a possible solution and inquire if it would relieve those pain points that users currently have|
+
 ## Interview Structure for problem 3: University gastronomic offer
 
 ## Interview Structure for problem 4: Student brigade
