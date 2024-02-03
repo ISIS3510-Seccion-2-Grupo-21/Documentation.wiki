@@ -166,7 +166,7 @@ Interviewee: Samuel Freire
 | :----------: |-----|----|----|----|
 | 1 | The student is trying to recycle an element | he looks a bit tense because he has to take the trash home and has to carry it throughout the university.. | Doing it at home is much easier because he has a system in place that he already knows. | A 20-year-old undergraduate student |
 |  2 | The student throws an item into the bins placed around the halls and Common areas in the university, without knowing if it's the correct bin or not. | The student does it hastily because he doesn't want to take much time for this action. He quickly reads the labels on the bins and compares them with the item he is about to throw away, but it either doesn't appear on the labels or he doesn't know what material it is made of. The lack of information makes him uncomfortable | The student lacks sufficient information beforehand and doesn't give enough importance to the situation. On the other hand, the bins dont provide clear and concise information | University Students |
-| 3 | what 3 | how 3 | why 3 | who 3 |
+| 3 | The student doesn't want to waste the sheets of paper given in class but doesn't know how to find another student who can make use of them | Frustrated, the student wants to do a good deed but doesn't know where to start. However, he also doesn't give it too much importance. | Despite the fact that the university has designated points where used paper can be left for others to use, there is very little information about the locations. The university does not provide much visibility or importance to these sustainable initiatives,So, students generally lack awareness of these .| The University Students |
 |  4 | what 4 | how 4 | why 4 | who 4 |
 
 ## Interview 6
