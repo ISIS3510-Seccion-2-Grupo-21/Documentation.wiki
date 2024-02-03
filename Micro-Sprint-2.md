@@ -25,6 +25,27 @@ For all of the interviews it is important to to the following
 4. Do you reside in Bogotá?
 
 ## Interview Structure for problem 1: Campus Interactive map application
+
+###Interview structure 1: Nicole Murillo Fonseca
+
+| Question  | Purpose | 
+| ---------- |:-----:|
+| 1. What si your full name? |  | 
+| 2. What is your age? |  | 
+| 3. In which academic program are you currently enrolled? | | 
+| 4. What is your current academic year or semester? | | 
+| 5. Do you have any previous experience in the development or use of applications related to university life?| | 
+| 6. What is your overall experience moving around the university and its surroundings, by that I mean finding the buildings, the right classroom or restaurants of your interest?| | 
+| 7. Do you believe this is a common issue among students?| | 
+| 8. How often do you seek information about the location of a building or nearby places to eat?| | 
+| 9. In what ways do you think an app consolidating information about university buildings, restaurants, classrooms (among other places) could streamline your daily life?| | 
+| 10. Do you see any potential issues with this app?| | 
+| 11. A lot of people think this app would only be used by newcomers during the first weeks, do you think one way to increase the app's frequency of usage would be by implementing additional features like notifications about daily university events, new restaurants, among other interesting alerts regarding the campus? How so?| | 
+| 12. Would you appreciate receiving this type of notifications?| | 
+| 13. If we were to implement this notifications, do you think this could enhance students' connection and participation in university events?| | 
+| 14. What would be the most significant benefit you expect to gain from an app that integrates all this information about the campus?| | 
+| 15. Can you identify any other unmentioned needs that an app of this nature could address to improve the university experience?| | 
+
 ## Interview Structure for problem 2: Recyclable and reusable materials at the university
 ## Interview Structure for problem 3: University gastronomic offer
 
