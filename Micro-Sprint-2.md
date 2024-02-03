@@ -58,8 +58,7 @@ This problem refers to giving and app where students and brigade students intera
 ## Interview structure for problem 3: University gastronomic offer
 
 
-
-**Interview Structure: Sebastian Ibañez**
+**Sebastian Ibañez**
 
 | Question  | Purpose | 
 | ---------- |----------|
