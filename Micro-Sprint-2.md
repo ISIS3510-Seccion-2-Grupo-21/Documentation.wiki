@@ -77,11 +77,11 @@ Interviewee: Alejandro
 [link interview 1](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Entrevista%20Alejandor%20Brigadista.m4a)
 
 | Situation  | What? | How? | Why? | Who? |
-| ---------- |:-----:|:----:|:----:|:----:|
-| sit 1 | what 1 | how 1 | why 1 | who 1 |
-| sit 2 | what 2 | how 2 | why 2 | who 2 |
-| sit 3 | what 3 | how 3 | why 3 | who 3 |
-| sit 4 | what 4 | how 4 | why 4 | who 4 |
+| :--------: |:-----:|:----:|:----:|:----:|
+| 1 | The participant notices a complex set of procedures and protocols in place during emergencies | The participant describes the amount of people that are called when an emergency happens before a student brigade memeber is requested | The communication should be the fastest given an emergency | Alejandro, a student brigadier |
+| 2 | The participant notices the lack of resources to comunicate with them | He explains how there is just one radio for 150 members of the student brigade | The participant stresses the importance of immediate collaboration | Alejandro, a student brigadier |
+| 3 | The participant aknowledge the preparation of the students | He is part of the team in charge of training the new members and expresses that is a ver meticulous procedure | The university want that the brigade teams are well prepared | Alejandro, a student brigadier |
+| 4 | The participant express that a an ap would be a good solution | By improving the communication system and updating the state of the emegency | The service given by the student brigade would be better | Alejandro, a student brigadier |
 
 ## Interview 2
 
