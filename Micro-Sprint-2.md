@@ -206,4 +206,9 @@ This meeting marked a significant step forward, laying the groundwork for an inn
 
 [Mockup in Figma](https://www.figma.com/file/f9ZBFD5KtC0GGBe45TtDnY/Mockup-Student-Brigade?type=design&node-id=0%3A1&mode=design&t=ArK36hGHHTCpc5lL-1)
 
+[video in repository](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/video.mp4)
+
+[video in youtube](https://youtu.be/GVU-8IFVU3o)
+
+
 
