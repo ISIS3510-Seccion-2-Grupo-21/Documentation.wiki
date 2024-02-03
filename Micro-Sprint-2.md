@@ -185,7 +185,7 @@ Interviewee: Santiago Perez
 |  4 | how an app can help students selling products near the university. | helping these students should be a very good functionality of the application, where they can write down the places they go to, make previous orders, see the offer and variety they have, and in which schedules they are available. | because these students are part of the gastronomic offer around the university maybe they don’t offer a fully lunch, but they offer some things that are interesting. |  all the students that offer food within the university or those who already have small businesses such as the interviewed Santiago Perez. |
 
 # Journey maps
-
+![Recycling journey map](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Journey%20Map%20Recyclable%20and%20reusable%20materials%20at%20the%20university.png)
 # Brainstorm process
 On February 1st, our team meet focused on talking about prevalent issues, specifically the one related to Student Brigade matter. This particular challenge involves the creation of an interactive application facilitating seamless communication between students and brigade members to enhance service efficiency within the university. We started at 7:00 pm, the meeting developed through various phases, having extensive discussion and decisive moments:
 
