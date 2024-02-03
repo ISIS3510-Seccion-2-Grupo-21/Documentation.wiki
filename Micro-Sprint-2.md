@@ -40,6 +40,20 @@ This problem refers to giving and app where students and brigade students intera
 | 14. What would be the most significant benefit you expect to gain from an app that integrates all this information about the campus?|Pinpoint the primary value proposition for the interviewee, helping to emphasize key features during the app development. | 
 | 15. Can you identify any other unmentioned needs that an app of this nature could address to improve the university experience?| Uncover additional user needs and requirements that may not have been explicitly addressed, contributing to a more comprehensive understanding of potential features.| 
 
+**Interview structure 2: Juan Camilo Bonet**
+
+| Question  | Purpose | 
+| ---------- |----------|
+| 1. Could you introduce yourself?
+ | Learn about the background of the interviewee | 
+| 2. Do you see yourself using this application? Why or why not | Figure out what could be issues that can become barriers to the use of the application. | 
+| 3. What kind of features do you want to see in this application | Determine what features are essential to have. | 
+| 4. Do you think this application could be useful? | Understand what could make the application more useful.| 
+| 5. To what kinds of people would the application be most useful.?| See whether the interviewee considers themselves the target audience for the application, or who they perceive the target audience to be. | 
+| 6. What problems do you think this application solves?
+| Figure out what the interviewee thinks is the underlying problem that needs to be solved.| 
+
+
 ## Interview structure for problem 2: Recyclable and reusable materials at the university
 
 **Santiago Latorre**
