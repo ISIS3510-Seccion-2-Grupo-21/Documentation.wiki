@@ -161,9 +161,9 @@ Interviewee: Juan Felipe García
 
 | Situation  | What? | How? | Why? | Who? |
 | :----------: |-----|----|----|----|
-| 1 | what 1 | how 1 | why 1 | who 1 |
-|  2 | what 2 | how 2 | why 2 | who 2 |
-| 3 | what 3 | how 3 | why 3 | who 3 |
+| 1 | The student wants to throw his trash in the correct bin to guarantee it is handled correctly | He checks for the information displayed in the bins and tries to figure out in which one it goes, but it somewhat confusing 1 | The images / examples shown in the bins are not clear enough to distinguish  1 | College, undergraduate student 1 |
+|  2 | The student wants to determine what kind of management he should give to his trash 2 | The student checks for the recycling information shown in the envelope. He gets frustrated when he is unable to know 2 | The envelope doesnt have information related to disposal management, or the student is in a hurry and cant spent so much time searching for the information 2 | College, undergraduate student 2 |
+| 3 | The student tries to apply recycling techniques in his daily life 3 | By not spending too much water, managing correctly the trash, keeping lights of when not needed 3 | He understands the importance of these practices to guarantee the enviromental care 3 | College, undergraduate student 3 |
 |  4 | what 4 | how 4 | why 4 | who 4 |
 
 ## Interview 5
