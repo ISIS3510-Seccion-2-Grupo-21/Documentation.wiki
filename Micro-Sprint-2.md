@@ -133,7 +133,7 @@ Interviewer: Santiago Latorre
 
 Interviewee: Juan Felipe García
 
-[link interview 4](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Recycling Interview.mp3)
+[link interview 4](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Recycling%20Interview.mp3)
 
 | Situation  | What? | How? | Why? | Who? |
 | ---------- |:-----:|:----:|:----:|:----:|
