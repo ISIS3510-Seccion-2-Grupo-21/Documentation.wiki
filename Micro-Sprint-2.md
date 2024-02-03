@@ -104,6 +104,8 @@ The interview will have the following questions:
 
 # Interview summary
 
+[Link interview Summary](https://github.com/ISIS3510-Seccion-2-Grupo-20/Documentation/blob/master/Sprint%201/Micro%20Sprint%202/Interviews-Summary.mp3)
+
 # Complete situations
 
 ## Interview 1: Student brigade
