@@ -1,4 +1,6 @@
 # Brainstorm Process
+For this MS we reflected and concluded that we did not need another brainstorming session as the previous one was deemed sufficient for this next stage. During this previous session we went above and beyond the expected steps, which is why we also did the prototyping steps. We utilized the techniques taught in class to do this, specifically the “yes, and” method and the four categories. Moreover, as we had chosen to focus on the brigade students for our problem, and its solution, knowing a brigade student that helped us by constantly having a potential user of our solution. That being said, while he was able to bring insight and challenge some of our assumptions we were also conscious during the entire process he is not the most representative or best insight source. This lets us establish a unique and distinguishable problem and display it in a concise and accurate way, through its pain points.
+
 # Decision Process
 # Empathy Maps
 # Personas
