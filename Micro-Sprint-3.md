@@ -17,4 +17,8 @@ Empathy map 5 | Empathy map 6
 ![EM 5](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Students_Brigadier_EM.png)| ![EM 6](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Students_Brigadier_EM.png)
 
 # Personas
+
+Persona 1 | Persona 2 | Persona 3
+:------------:|:-------------:|:-------------:
+![Persona 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png)| ![Persona 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png)| ![Persona 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png)
 # Solution Description
