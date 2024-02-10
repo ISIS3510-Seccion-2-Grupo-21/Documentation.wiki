@@ -8,9 +8,9 @@ Empathy map 1: Brigade Student | Empathy map 2: Professor Student
 :------------:|:-------------:
 ![EM 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Students_Brigadier_EM.png)| ![EM 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Empathy%20map%20Professor.png)
 
-Empathy map 3 | Empathy map 4
+Empathy map 3: university | Empathy map 4
 :------------:|:-------------:
-![EM 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Students_Brigadier_EM.png)| ![EM 4](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Students_Brigadier_EM.png)
+![EM 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/empathy%20map%20university.png)| ![EM 4](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Students_Brigadier_EM.png)
 
 Empathy map 5 | Empathy map 6
 :------------:|:-------------:
