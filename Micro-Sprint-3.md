@@ -16,9 +16,9 @@ Empathy map 3: university | Empathy map 4: Exchange Student
 :------------:|:-------------:
 ![EM 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/empathy%20map%20university.png)| ![EM 4](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/empathy_map_exchange_student.png)
 
-Empathy map 5: Student | Empathy map 6
+Empathy map 5: Student | Empathy map 6: Administrative Brigadier
 :------------:|:-------------:
-![EM 5](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Empathy%20map%20-%20Student.png)| ![EM 6](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Students_Brigadier_EM.png)
+![EM 5](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Empathy%20map%20-%20Student.png)| ![EM 6](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Copia%20de%20Sees.png)
 
 # Personas
 
