@@ -25,7 +25,7 @@ Empathy map 5: Student | Empathy map 6: Administrative Brigadier
 
 Persona 1: Brigade students | Persona 2 | Persona 3
 :--------------------------:|:---------:|:------------:
-<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png" width="350"/> | <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona.drawio.png" width="400" height="390"/> | <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona_Professor.png" width="350"/>
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png" width="350"/> | <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona.drawio.png" width="400" height="370"/> | <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona_Professor.png" width="350"/>
 
 
 Links to personas: 
