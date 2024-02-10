@@ -14,7 +14,7 @@ Empathy map 3: university | Empathy map 4: Exchange Student
 
 Empathy map 5: Student | Empathy map 6
 :------------:|:-------------:
-![EM 5]()| ![EM 6]()
+![EM 5](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Empathy%20map%20-%20Student.png)| ![EM 6]()
 
 # Personas
 
