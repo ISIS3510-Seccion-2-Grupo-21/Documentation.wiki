@@ -28,4 +28,11 @@ Persona 1: Brigade students | Persona 2 | Persona 3
 
 links to personas: 
 [Persona 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png), [Persona 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona.drawio.png), [Persona 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona_Professor.png)
+
 # Solution Description
+
+Our solution to the chosen problem aims to streamline communication between student brigadiers and the university community through an application equipped with an integrated chat feature. This allows students to alert brigadiers registered on the platform about any emergencies. The purpose of this chat is to improve the notification and response time to various situations around campus where the student brigade can be of assistance. The idea is for both brigadiers and students to select their respective roles within the application and engage in the appropriate chat channels.
+
+Furthermore, we have decided to incorporate additional functionalities to make this application a more comprehensive "campus safety" solution. On one hand, the app will included alerts that notify all students in the event of an evacuation, whether it be campus-wide or specific to a particular building. This feature proves useful in scenarios such as earthquakes or fires, among other emergencies. On the other hand, students can also report incidents of misconduct, abuse, assault, and discrimination (MAAD) through the application, streamlining the reporting process to the relevant authorities among the university.
+
+Lastly, the application will feature campus safety news and tips that can be valuable to the community. For instance, cautionary advice about slippery areas during rainy weather or reminders to turn off certain equipment in laboratories to prevent electrical hazards. We believe that our solution provides students, faculty, and the entire university community with a sense of security—just an app away from seeking help, receiving emergency notifications, reporting incidents, and accessing a wealth of useful tips and news to enhance safety on campus.
