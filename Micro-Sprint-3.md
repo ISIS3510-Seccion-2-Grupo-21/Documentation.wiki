@@ -3,6 +3,9 @@ For this MS we reflected and concluded that we did not need another brainstormin
 
 # Decision Process
 The ideation process we began with a brainstorm where all our ideas diverged into different solutions. We employed the "Yes, and" method during this phase to generate more ideas than our initial try. Next, we started the converge phase, where we classified the solutions into four categories (the most rational, the most likely to delight, the darling, and the long shot). Then we did a post-it voting session to select the most promising ideas. Finally, we select three options to be our main ideas: reporting emergencies as a user, reporting students through the MAAD protocols, and chatting with the brigade.
+
+![EM 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/brainstorming_process.png)
+
 # Empathy Maps
 
 Empathy map 1: Brigade Student | Empathy map 2: Professor Student
