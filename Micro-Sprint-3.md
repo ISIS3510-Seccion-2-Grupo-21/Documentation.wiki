@@ -28,7 +28,7 @@ Persona 1: Brigade students | Persona 2 | Persona 3
 <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png" width="350"/> | <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona.drawio.png" width="400" height="400"/> | <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona_Professor.png" width="350"/>
 
 
-links to personas: 
+Links to personas: 
 [Persona 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png), [Persona 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona.drawio.png), [Persona 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Persona_Professor.png)
 
 # Solution Description
