@@ -29,24 +29,34 @@ Problem 12| Alternative 12| Solution 12|
 
 # Context Canvas
 # Business Questions
-**Type 1:**
+## Type 1:
+questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc.
+
 * What is the most common cause of app crashes at peak hours?
 
-Type 2:
+## Type 2:
+questions that focus on improving user experience in the daily usage/interaction.
+
 * 1
 * 2
 * 3
 * 4
 
-**Type 3:**
+## Type 3:
+questions that helps the business to decide about the implementation of a new feature, or removal/update of an existing one.
+
 * 1
 * 2
 * 3
 
-**Type 4:**
+## Type 4:
+questions that helps the business to understand how they can make profit or take advantage from its data with third party companies.
+
 * 1
 
-**Type 5:**
+## Type 5:
+questions that are meant to answer more than one topic from the other four types.
+
 * Is there a correlation between the OS of the user and app performance (e.g., crashes or slow loading times)?
 
 # VD Map
