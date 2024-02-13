@@ -5,8 +5,8 @@
 # Problem Alternative solution (PAS)
 | Problem | Alternative | Solution |
 ----------|-------------|----------|
-Problem 1| Alternative 1| Solution 1|
-Problem 2| Alternative 2| Solution 2|
+I'm worried about the misinformation surrounding evacuation drills and safety measures that students encounter daily.| Encourage people to assist to the courses that the university offer| A platform that contains the necessary information to understand the safety measures and courses that are offered in the university|
+I'm worried about the time that takes to communicate to a brigade student when an emergency happens| Every brigade student has a radio| A mobile app that follows the protocols to communicate the risk center and the brigadier students at the same time|
 Problem 3| Alternative 3| Solution 3|
 Problem 4| Alternative 4| Solution 4|
 Problem 5| Alternative 5| Solution 5|
