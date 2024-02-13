@@ -30,7 +30,7 @@ Problem 12| Alternative 12| Solution 12|
 # Context Canvas
 # Business Questions
 **Type 1:**
-* 1
+* What is the most common cause of app crashes at peak hours?
 
 Type 2:
 * 1
@@ -47,6 +47,6 @@ Type 2:
 * 1
 
 **Type 5:**
-* 1
+* Is there a correlation between the OS of the user and app performance (e.g., crashes or slow loading times)?
 
 # VD Map
