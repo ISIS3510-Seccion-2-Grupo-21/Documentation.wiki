@@ -45,7 +45,7 @@ questions that focus on improving user experience in the daily usage/interaction
 ## Type 3:
 questions that helps the business to decide about the implementation of a new feature, or removal/update of an existing one.
 
-* 1
+* Which core functionalities are not being used in the app in the last six months?
 * 2
 * 3
 
