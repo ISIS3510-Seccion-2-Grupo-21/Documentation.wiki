@@ -37,7 +37,7 @@ questions that are related to crashes, bugs, performance, stability issues, devi
 ## Type 2:
 questions that focus on improving user experience in the daily usage/interaction.
 
-* 1
+* Which users spend the most time on the app? Which users spend the least?
 * 2
 * 3
 * 4
