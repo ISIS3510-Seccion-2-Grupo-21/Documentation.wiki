@@ -18,7 +18,7 @@ I'm worried about the misinformation surrounding evacuation drills and safety me
 I'm worried about the time that takes to communicate to a brigade student when an emergency happens| Every brigade student has a radio| A mobile app that follows the protocols to communicate the risk center and the brigadier students at the same time|
 Current communication channels between students and brigadiers lack efficiency, leading to delays in responding to emergencies on campus.| current channels of communication with the brigade|  By providing a direct and streamlined communication channel, the app enhances notification and response times to various situations, improving campus safety overall.|
 sometimes students who encounter problems on campus do not know how to use the MAAD protocol.| the current web sites have the appropriate information to be able to use MAAD protocol |the app will provide a space with which you can use the MAAD protocol in a simple and fast way to solve this kind of problems.|
-Problem 5| Alternative 5| Solution 5|
+Most students don't know how to contact the brigade when there is an emergency, and rely in professors to seek for help| Ask the security personnel for help, or use the phones located in every classroom| The app provides both direct communication and contact information to guarantee the students can reach the brigade eficiently|
 Problem 6| Alternative 6| Solution 6|
 Problem 7| Alternative 7| Solution 7|
 Problem 8| Alternative 8| Solution 8|
