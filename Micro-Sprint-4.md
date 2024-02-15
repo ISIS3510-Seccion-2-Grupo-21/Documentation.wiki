@@ -16,8 +16,8 @@ Cultivates a feeling of safety within the university community, offering a one-s
 ----------|-------------|----------|
 I'm worried about the misinformation surrounding evacuation drills and safety measures that students encounter daily.| Encourage people to assist to the courses that the university offer| A platform that contains the necessary information to understand the safety measures and courses that are offered in the university|
 I'm worried about the time that takes to communicate to a brigade student when an emergency happens| Every brigade student has a radio| A mobile app that follows the protocols to communicate the risk center and the brigadier students at the same time|
-Problem 3| Alternative 3| Solution 3|
-Problem 4| Alternative 4| Solution 4|
+Current communication channels between students and brigadiers lack efficiency, leading to delays in responding to emergencies on campus.| current channels of communication with the brigade|  By providing a direct and streamlined communication channel, the app enhances notification and response times to various situations, improving campus safety overall.|
+sometimes students who encounter problems on campus do not know how to use the MAAD protocol.| the current web sites have the appropriate information to be able to use MAAD protocol |the app will provide a space with which you can use the MAAD protocol in a simple and fast way to solve this kind of problems.|
 Problem 5| Alternative 5| Solution 5|
 Problem 6| Alternative 6| Solution 6|
 Problem 7| Alternative 7| Solution 7|
