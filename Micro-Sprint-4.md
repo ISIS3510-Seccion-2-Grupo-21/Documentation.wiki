@@ -46,13 +46,13 @@ questions that focus on improving user experience in the daily usage/interaction
 questions that helps the business to decide about the implementation of a new feature, or removal/update of an existing one.
 
 * Which core functionalities are not being used in the app in the last six months?
-* 2
+* What types of campus safety news and tips are most accessed by the university community, and are there any emerging trends or topics that could inform future content creation?
 * 3
 
 ## Type 4:
 questions that helps the business to understand how they can make profit or take advantage from its data with third party companies.
 
-* 1
+* How frequently are students utilizing the evacuation alerts feature during emergency situations, and what is the average response time for students to acknowledge these alerts?
 
 ## Type 5:
 questions that are meant to answer more than one topic from the other four types.
