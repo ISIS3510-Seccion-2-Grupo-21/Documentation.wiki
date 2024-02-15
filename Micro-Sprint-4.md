@@ -54,6 +54,8 @@ questions that helps the business to understand how they can make profit or take
 
 * How frequently are students utilizing the evacuation alerts feature during emergency situations, and what is the average response time for students to acknowledge these alerts?
 
+* Are there opportunities to analyze the data to identify trends in emergency incidents and allocate resources more effectively?
+
 ## Type 5:
 questions that are meant to answer more than one topic from the other four types.
 
