@@ -75,4 +75,177 @@ questions that are meant to answer more than one topic from the other four types
 
 # Functional Scenarios
 
+| **Functional Scenario** | Functional Scenario number 1 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 2 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 3 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 4 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 5 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 6 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 7 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 8 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 9 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 10 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 11 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Functional Scenario number 12 |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
 # Quality Scenarios
+
+**Scenario Name** | Scenario number 1 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 2 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 3 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 4 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 5 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 6 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name **| Scenario number 7 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 8 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 9 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 10 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 11 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+**Scenario Name** | Scenario number 12 |
+------------ | ----------------- |
+**Quality Attributes** | Description Quality Attributes |
+**App status and context** | Description App status and context |
+**Changes in the context** | Description Changes in the context|
+**System reaction** | Description Changes in the context|
+
+# Ethics Component
+In the following video we have all reflected and talked about the personal ethical concerns, the professional ethical concerns, the environmental and social concerns of our product and the ethical implications of our product in the world and the people.
+
+[Ethics Component]()
