@@ -22,7 +22,7 @@ Most students don't know how to contact the brigade when there is an emergency, 
 Students who want to volunteer and be part of the brigade find very few information realted to the enrollment process| Contact the student brigade directly through their social media and wait for an answer| The app contains clear information about the requirements, functions and nexts steps related to becoming part of the student brigade.|
 No hay aviso oportuno de las evacuaciones en proceso.| Alternative 7| Solution 7|
 Procesos MAAD tediosos y demorados.| Alternative 8| Solution 8|
-During an emergency, I'm concerned about the communication among brigadiers, which can affect the coordination and effectiveness of assistance.| Alternative 9| Solution 9|
+During an emergency, I'm concerned about the communication among brigadiers, which can affect the coordination and effectiveness of assistance.| The brigadiers will go to the nearest location where they identify an emergency.| Solution 9|
 Problem 10| Alternative 10| Solution 10|
 Problem 11| Alternative 11| Solution 11|
 Problem 12| Alternative 12| Solution 12|
