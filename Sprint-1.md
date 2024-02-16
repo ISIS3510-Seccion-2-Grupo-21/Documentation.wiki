@@ -1,6 +1,11 @@
-# Selected problem
+# Problem and Solution proposed
 
-# Proposed Solution
+## Problem
+The student brigadiers are struggling significantly with communication, impeding their ability to respond effectively to emergencies within the university community. The lack of clear and efficient communication channels results in delays in notifying brigadiers about critical situations, 
+Putting the safety of the entire community at risk. Students encounter challenges in quickly reporting emergencies and incidents, which delays the brigade's timely response. Additionally, the lack of a centralized system for reporting various incidents, including misconduct, abuse, assault, and discrimination (MAAD), Makes communication problems even worse. The existing situation doesn't have a specific platform for immediate interaction between students and brigadiers, leading to potential delays in response during emergencies. Addressing these communication gaps is crucial in order to create a complete solution that makes reporting quicker and ensures smooth sharing of information. This, in turn, enhances safety on campus and establishes a more secure environment.
+
+## Solution
+In response to the identified problem, our proposed solution revolves around the development of an application aimed at enhancing communication between student brigadiers and the broader university community. The key component of this application is its integrated chat feature, allowing students to quickly notify registered brigadiers of emergencies. The main goal is to substantially enhance notification and response times in various on-campus situations where the student brigade is pivotal. Users can define their roles in the application, participating in specific chat channels based on their responsibilities.
 
 # Revenue Model
 
