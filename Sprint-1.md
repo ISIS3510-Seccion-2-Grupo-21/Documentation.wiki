@@ -8,9 +8,11 @@ In response to the identified problem, our proposed solution revolves around the
 
 Regarding the immediate communication challenge, our solution transforms into a comprehensive "campus safety" feature. The application not only shares alerts to all students during evacuations, whether campus-wide or specific to particular buildings, but also serves as a conduit for reporting incidents, such as misconduct, abuse, assault, and discrimination (MAAD). This simplified reporting process guarantees effective communication with the pertinent university authorities. Moreover, our solution enhances the user experience by incorporating additional functionalities, acting as a hub for campus safety news and tips. It provides valuable information, including cautionary advice for specific weather conditions or reminders to prevent risks in laboratories, aiming to be a comprehensive resource. We believe our solution not only addresses the immediate communication challenge but also cultivates a feeling of safety within the university community, offering a one-stop solution for seeking help, receiving emergency notifications, reporting incidents, and accessing a wealth of safety-related information and updates.
 
-# Revenue Model
+# Value Proposal and Revenue model
 
-# Value Proposal
+## Value Proposal
+
+## Revenue model
 
 # Problem Alternative Solution (PAS)
 
