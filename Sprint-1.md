@@ -33,32 +33,39 @@ Empathy map 5: Student | Empathy map 6: Administrative Brigadier
 
 # Business Questions
 
-## Type 1:
+## Type 1 (App's Telemetry):
 questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc.
+
 * 1
 * 2
 
-## Type 2:
+## Type 2 (Direct User Experience):
 questions that focus on improving user experience in the daily usage/interaction.
+
 * 1
 * 2
 * 3
 * 4
 
-## Type 3:
+## Type 3 (Feature Analysis):
 questions that helps the business to decide about the implementation of a new feature, or removal/update of an existing one.
+
 * 1
 * 2
 * 3
 * 4
 
-## Type 4:
+## Type 4 (Benefits from Data):
 questions that helps the business to understand how they can make profit or take advantage from its data with third party companies.
+
 * 1
 * 2
 
-## Type 5:
+* Are there opportunities to analyze the data to identify trends in emergency incidents and allocate resources more effectively?
+
+## Type 5 (Mixed Business Questions):
 questions that are meant to answer more than one topic from the other four types.
+
 * 1
 * 2
 
