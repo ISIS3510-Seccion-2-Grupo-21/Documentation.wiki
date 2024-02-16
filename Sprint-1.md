@@ -13,6 +13,17 @@
 # Personas
 
 # Empathy Maps
+Empathy map 1: Brigade Student | Empathy map 2: Professor Student
+:------------:|:-------------:
+![EM 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Students_Brigadier_EM.png)| ![EM 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Empathy%20map%20Professor.png)
+
+Empathy map 3: university | Empathy map 4: Exchange Student
+:------------:|:-------------:
+![EM 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/empathy%20map%20university.png)| ![EM 4](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/empathy_map_exchange_student.png)
+
+Empathy map 5: Student | Empathy map 6: Administrative Brigadier
+:--------------------:|:-----------------------------------:
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Empathy%20map%20-%20Student.png" width="450"/> | <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Copia%20de%20Sees.png" width="450"/>
 
 # Business Questions
 
