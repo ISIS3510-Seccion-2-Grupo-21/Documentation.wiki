@@ -39,7 +39,7 @@ questions that focus on improving user experience in the daily usage/interaction
 
 * Which users spend the most time on the app? Which users spend the least?
 * How many clicks does it take the user to contact the student brigade through the app?
-* 3
+* How long does the user take to report an emergency in the app?
 * 4
 
 ## Type 3:
