@@ -21,7 +21,7 @@ sometimes students who encounter problems on campus do not know how to use the M
 Most students don't know how to contact the brigade when there is an emergency, and rely in professors to seek for help| Ask the security personnel for help, or use the phones located in every classroom| The app provides both direct communication and contact information to guarantee the students can reach the brigade eficiently|
 Students who want to volunteer and be part of the brigade find very few information realted to the enrollment process| Contact the student brigade directly through their social media and wait for an answer| The app contains clear information about the requirements, functions and nexts steps related to becoming part of the student brigade.|
 No hay aviso oportuno de las evacuaciones en proceso.| Alternative 7| Solution 7|
-Proceos MAAD tediosos y demorados.| Alternative 8| Solution 8|
+Procesos MAAD tediosos y demorados.| Alternative 8| Solution 8|
 Problem 9| Alternative 9| Solution 9|
 Problem 10| Alternative 10| Solution 10|
 Problem 11| Alternative 11| Solution 11|
