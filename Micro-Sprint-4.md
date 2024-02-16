@@ -19,7 +19,7 @@ I'm worried about the time that takes to communicate to a brigade student when a
 Current communication channels between students and brigadiers lack efficiency, leading to delays in responding to emergencies on campus.| current channels of communication with the brigade|  By providing a direct and streamlined communication channel, the app enhances notification and response times to various situations, improving campus safety overall.|
 sometimes students who encounter problems on campus do not know how to use the MAAD protocol.| the current web sites have the appropriate information to be able to use MAAD protocol |the app will provide a space with which you can use the MAAD protocol in a simple and fast way to solve this kind of problems.|
 Most students don't know how to contact the brigade when there is an emergency, and rely in professors to seek for help| Ask the security personnel for help, or use the phones located in every classroom| The app provides both direct communication and contact information to guarantee the students can reach the brigade eficiently|
-Problem 6| Alternative 6| Solution 6|
+Students who want to volunteer and be part of the brigade find very few information realted to the enrollment process| Contact the student brigade directly through their social media and wait for an answer| The app contains clear information about the requirements, functions and nexts steps related to becoming part of the student brigade.|
 Problem 7| Alternative 7| Solution 7|
 Problem 8| Alternative 8| Solution 8|
 Problem 9| Alternative 9| Solution 9|
