@@ -30,12 +30,12 @@ Problem 12| Alternative 12| Solution 12|
 # Context Canvas
 # Business Questions
 ## Type 1 (App's Telemetry):
-questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc.
+Questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc.
 
 * What is the most common cause of app crashes at peak hours?
 
 ## Type 2 (Direct User Experience):
-questions that focus on improving user experience in the daily usage/interaction.
+Questions that focus on improving user experience in the daily usage/interaction.
 
 * Which users spend the most time on the app? Which users spend the least?
 * How many clicks does it take the user to contact the student brigade through the app?
@@ -43,21 +43,21 @@ questions that focus on improving user experience in the daily usage/interaction
 * How frequently do students engage with evacuation notifications, and does this affect their response time during drills or real emergencies?
 
 ## Type 3 (Feature Analysis):
-questions that helps the business to decide about the implementation of a new feature, or removal/update of an existing one.
+Questions that help the business to decide about the implementation of a new feature, or removal/update of an existing one.
 
 * Which core functionalities are not being used in the app in the last six months?
 * What types of campus safety news and tips are most accessed by the university community, and are there any emerging trends or topics that could inform future content creation?
 * Are there any emerging trends or user feedback indicating a demand for additional safety-related features beyond the current offerings?
 
 ## Type 4 (Benefits from Data):
-questions that helps the business to understand how they can make profit or take advantage from its data with third party companies.
+Questions that help the business to understand how they can make profit or take advantage from its data with third party companies.
 
 * How frequently are students utilizing the evacuation alerts feature during emergency situations, and what is the average response time for students to acknowledge these alerts?
 
 * Are there opportunities to analyze the data to identify trends in emergency incidents and allocate resources more effectively?
 
 ## Type 5 (Mixed Business Questions):
-questions that are meant to answer more than one topic from the other four types.
+Questions that are meant to answer more than one topic from the other four types.
 
 * Is there a correlation between the OS of the user and app performance (e.g., crashes or slow loading times)?
 
