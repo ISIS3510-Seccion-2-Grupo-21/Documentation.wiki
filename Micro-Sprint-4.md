@@ -9,7 +9,7 @@ Regarding the immediate communication challenge, our solution transforms into a 
 
 # Analytics Persona
 
-<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/Persona.png" alt="EM 1" width="300">
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/Persona.png" alt="EM 1" width="600">
 
 
 # Problem Alternative solution (PAS)
