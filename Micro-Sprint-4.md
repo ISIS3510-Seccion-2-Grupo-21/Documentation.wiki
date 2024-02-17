@@ -29,6 +29,8 @@ Problem 11| Alternative 11| Solution 11|
 Problem 12| Alternative 12| Solution 12|
 
 # Context Canvas
+![Context Canvas](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/Context_Canvas.png)
+
 # Business Questions
 ## Type 1 (App's Telemetry):
 Questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc.
