@@ -26,7 +26,7 @@ I need a faster way to contact my MAAD advisor in case I have new information or
 During an emergency, I'm concerned about the communication among brigadiers, which can affect the coordination and effectiveness of assistance.| The brigadiers will go to the nearest location where they identify an emergency.| The application can operate using the university's local networks even if they are not connected to the external internet. Additionally, the app could display designated zones for each brigadier to better coordinate.|
 Students want to know how to be prepared and what to do in the case of an emergency. | Students rely on information they hear on the internet that may or may not be accurate. | Provide fact-checked information on what to do in emergencies and how to be prepared.|
 Students want an easy way to provide feedback about the MAAD process.| Communicate directly with MAAD advisors.| Provide a quick survey in the application after a MAAD case is marked as closed.
-|Problem 12| Alternative 12| Solution 12|
+|Students want an easy way to provide feedback on brigadiers and emergency responses.| Communicate directly with brigadiers.| Provide a quick survey in the application after an emergency case is marked as closed.|
 
 # Context Canvas
 ![Context Canvas](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/Context_Canvas.png)
