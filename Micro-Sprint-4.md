@@ -47,7 +47,7 @@ questions that helps the business to decide about the implementation of a new fe
 
 * Which core functionalities are not being used in the app in the last six months?
 * What types of campus safety news and tips are most accessed by the university community, and are there any emerging trends or topics that could inform future content creation?
-* 3
+* In the actual market, what are the popular safety notification functionalities offered by our competition?
 
 ## Type 4 (Benefits from Data):
 questions that helps the business to understand how they can make profit or take advantage from its data with third party companies.
