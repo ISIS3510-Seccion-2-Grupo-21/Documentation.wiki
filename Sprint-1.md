@@ -30,8 +30,6 @@ During an emergency, I'm concerned about the communication among brigadiers, whi
 Students want to know how to be prepared and what to do in the case of an emergency. | Students rely on information they hear on the internet that may or may not be accurate. | Provide fact-checked information on what to do in emergencies and how to be prepared.|
 Students want an easy way to provide feedback about the MAAD process.| Communicate directly with MAAD advisors.| Provide a quick survey in the application after a MAAD case is marked as closed.
 |Students want an easy way to provide feedback on brigadiers and emergency responses.| Communicate directly with brigadiers.| Provide a quick survey in the application after an emergency case is marked as closed.|
-Problema 13| Alternative 13| Solution 13 |
-Problema 14| Alternative 14| Solution 14 |
 
 # Context Canvas
 
