@@ -40,7 +40,7 @@ questions that focus on improving user experience in the daily usage/interaction
 * Which users spend the most time on the app? Which users spend the least?
 * How many clicks does it take the user to contact the student brigade through the app?
 * How frequently are students utilizing the chat feature to communicate with the student brigade on a daily basis?
-* 4
+* How frequently do students engage with evacuation notifications, and does this affect their response time during drills or real emergencies?
 
 ## Type 3 (Feature Analysis):
 questions that helps the business to decide about the implementation of a new feature, or removal/update of an existing one.
