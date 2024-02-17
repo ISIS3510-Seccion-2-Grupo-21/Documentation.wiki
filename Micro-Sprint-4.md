@@ -65,3 +65,4 @@ Questions that are meant to answer more than one topic from the other four types
 * Is there a correlation between the OS of the user and app performance (e.g., crashes or slow loading times)?
 
 # VD Map
+![The Visualization-Data map](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/RESQ.drawio.png)
