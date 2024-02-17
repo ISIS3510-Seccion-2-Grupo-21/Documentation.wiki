@@ -15,7 +15,7 @@ Regarding the immediate communication challenge, our solution transforms into a 
 # Problem Alternative solution (PAS)
 | Problem | Alternative | Solution |
 ----------|-------------|----------|
-I'm worried about the misinformation surrounding evacuation drills and safety measures that students encounter daily.| Encourage people to assist to the courses that the university offer| A platform that contains the necessary information to understand the safety measures and courses that are offered in the university.|
+I'm worried about the misinformation surrounding evacuation drills and safety measures that students encounter daily.| Encourage people to assist to the courses that the university offer.| A platform that contains the necessary information to understand the safety measures and courses that are offered in the university.|
 I'm worried about the time that takes to communicate to a brigade student when an emergency happens.| Every brigade student has a radio.| A mobile app that follows the protocols to communicate the risk center and the brigadier students at the same time.|
 Current communication channels between students and brigadiers lack efficiency, leading to delays in responding to emergencies on campus.| Current channels of communication with the brigade.|  By providing a direct and streamlined communication channel, the app enhances notification and response times to various situations, improving campus safety overall.|
 Sometimes students who encounter problems on campus do not know how to use the MAAD protocol.| The current web sites have the appropriate information to be able to use MAAD protocol. |The app will provide a space with which you can use the MAAD protocol in a simple and fast way to solve this kind of problems.|
