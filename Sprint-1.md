@@ -35,6 +35,18 @@ Students want an easy way to provide feedback about the MAAD process.| Communica
 
 # Personas
 
+Persona 1: Brigade students | Persona 2: University Student |
+:--------------------------:|:---------:|
+![Persona 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png)| ![Persona 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juan.png)
+
+Persona 3: Los Andes professor | Persona 4: Analytics persona |
+:--------------------------:|:---------:|
+![Persona 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juana.png)| ![Analytics Pesona](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Analitica.png) 
+
+
+Links to personas: 
+[Persona 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png), [Persona 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juan.png), [Persona 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juana.png), [Analytics Pesona](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Analitica.png)
+
 # Empathy Maps
 Empathy map 1: Brigade Student | Empathy map 2: Professor Student
 :------------:|:-------------:
