@@ -32,6 +32,7 @@ Students want an easy way to provide feedback about the MAAD process.| Communica
 |Students want an easy way to provide feedback on brigadiers and emergency responses.| Communicate directly with brigadiers.| Provide a quick survey in the application after an emergency case is marked as closed.|
 
 # Context Canvas
+![Context Canvas](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/Context_Canvas.png)
 
 # Personas
 
@@ -96,6 +97,7 @@ Questions that are meant to answer more than one topic from the other four types
 * 2
 
 # VD Map
+![The Visualization-Data map](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/RESQ.drawio.png)
 
 # Functional Scenarios
 
