@@ -26,6 +26,36 @@ Unlike traditional data monetization, where user data is sold, our approach focu
 
 This revenue model is designed with a long-term vision, aligning with the app's mission to enhance safety and communication within the university community. The success of this model is contingent on building strong relationships with the university, fostering a culture of philanthropy, and ensuring responsible and ethical use of user data. As we embark on this endeavor, we anticipate positive financial outcomes, aligning with our commitment to delivering a secure and effective communication platform for brigade students and emergency situations.
 
+## Cost model
+The Cost model of the development is based on:
+
+### Workforce
+
+* Business Analyst Jr: It's responsibility will be Requirement gathering, market analysis, and project planning.
+* Data Engineer Jr.: It's responsibility will be Design and implement data solutions, manage databases.
+* Developer Jr.: It's responsibility will be Writing code, implementing features.
+* Data Scientist Jr.: It's responsibility will be Analyzing and interpreting complex data sets.
+* (QA Engineer) Tester Jr.: It's responsibility will be Testing and quality assurance.
+* Software Developer: It's responsibility will be Senior-level coding, architecture design.
+* UI/UX Designer: It's responsibility will be Designing the user interface and user experience.
+* Senior Software Developer / Project Manager: It's responsibility will be Senior-level development, project management.
+
+### Platforms:
+* App Store
+* Google Store
+
+### Infrastructure:
+* Azure SQL Database
+* Azure App Services
+* Azure Virtual Machines
+
+### Additional costs
+Licensing fees for development tools.
+Miscellaneous expenses.
+Total Cost of App Development:
+
+Total Cost = (Workforce Costs) + (Platform Costs) + (Infrastructure Costs) + (Additional Costs)
+
 # Problem Alternative Solution (PAS)
 
 | Problem | Alternative | Solution |
