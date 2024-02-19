@@ -173,19 +173,19 @@ Questions that are meant to answer more than one topic from the other four types
 
 # Quality Scenarios
 
-**Scenario Name** | Scenario number 1 |
+**Scenario Name** | Overloaded Server during Campus-Wide Emergency |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Scalability, Reliability |
+**App status and context** | A campus-wide emergency triggers numerous users accessing the app simultaneously. |
+**Changes in the context** | The server experiences high traffic and becomes overloaded |
+**System reaction** | The app dynamically scales its server capacity to handle increased load, ensuring uninterrupted access for users during critical situations |
 
-**Scenario Name** | Scenario number 2 |
+**Scenario Name** | Incomplete Incident Reporting |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Usability |
+**App status and context** | A user starts reporting an incident but leaves the app before completing the process. |
+**Changes in the context** | The incident report is left incomplete. |
+**System reaction** | The app sends a push notification to remind the user to complete the incident report or provides an option to resume the reporting process |
 
 **Scenario Name** | Scenario number 3 |
 ------------ | ----------------- |
