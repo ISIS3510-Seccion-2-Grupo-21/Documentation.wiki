@@ -87,19 +87,19 @@ Questions that are meant to answer more than one topic from the other four types
 
 # Functional Scenarios
 
-| **Functional Scenario** | Functional Scenario number 1 |
+| **Functional Scenario** | Alejandro, as a registered brigadier, during a campus-wide emergency evacuation, wants to use the application to quickly communicate with all students, providing real-time updates and instructions to ensure a smooth evacuation process. |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | Alejandro |
+| **How?** |  By accessing the integrated notification feature and selecting the campus-wide emergency channel |
+| **what?** | Send real-time updates and instructions to all students using the application. |
+| **why?** | To ensure a coordinated and efficient evacuation process during emergencies. |
 
-| **Functional Scenario** | Functional Scenario number 2 |
+| **Functional Scenario** | Alex, a student, when witnessing an on-campus incident of misconduct, wants to use the application to report it promptly to the university authorities, ensuring swift action is taken. |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | Alex |
+| **How?** | By accessing the application and selecting the "Report Incident" feature. |
+| **what?** | Report the incident, providing details and evidence through the application. |
+| **why?** | To contribute to maintaining a safe and respectful campus environment. |
 
 | **Functional Scenario** | Functional Scenario number 3 |
 |---------------------|----------------------------- |
