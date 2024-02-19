@@ -13,6 +13,18 @@ Regarding the immediate communication challenge, our solution transforms into a 
 ## Value Proposal
 
 ## Revenue model
+The revenue model for our app will primarily rely on three different activities:
+
+**1. Partnerships with the University:**
+Our main source of revenue revolves around building strong partnerships with universities. This includes working closely with academic departments, student services, and administrative units. These partnerships may lead to special features for students, faculty, and staff, creating a valuable ecosystem within the app. Universities can take advantage of the app's ability to improve communication during emergencies, boost campus safety, and nurture a sense of community. In exchange, these partnerships could include a mutually agreed upon financial contribution, ensuring the app's sustainability and ongoing enhancement.
+
+**2. Donations:**
+Recognizing the social impact and critical nature of our app, we will adopt a revenue model based on donations. This will involve engaging with alumni, local businesses, and philanthropic individuals who are dedicated to promoting campus safety and effective emergency communication. We will strategically plan donation drives and campaigns, highlighting the app's positive impact on the university community's welfare. Users will be encouraged to make voluntary contributions, and donors will be recognized and acknowledged within the app.
+
+**3. Data Benefits:**
+Unlike traditional data monetization, where user data is sold, our approach focuses on leveraging anonymized data to provide valuable insights to the university. Strict adherence to privacy agreements and service level agreements (SLA) ensures user trust and compliance with data protection regulations. Universities can utilize aggregated, anonymized data to improve campus infrastructure, emergency response plans, and overall student experience. Revenue generated from providing such insights will contribute to the financial sustainability of the app without compromising user privacy.
+
+This revenue model is designed with a long-term vision, aligning with the app's mission to enhance safety and communication within the university community. The success of this model is contingent on building strong relationships with the university, fostering a culture of philanthropy, and ensuring responsible and ethical use of user data. As we embark on this endeavor, we anticipate positive financial outcomes, aligning with our commitment to delivering a secure and effective communication platform for brigade students and emergency situations.
 
 # Problem Alternative Solution (PAS)
 
