@@ -157,7 +157,7 @@ Questions that are meant to answer more than one topic from the other four types
 | **what?** | Report the incident, providing details and evidence through the application. |
 | **why?** | To contribute to maintaining a safe and respectful campus environment. |
 
-| **Functional Scenario** | Functional Scenario number 3 |
+| **Functional Scenario** | As a brigade member during an emergency, I want to be able to consult the application to find points where brigade members are needed. |
 |---------------------|----------------------------- |
 | **Who?** | Description who |
 | **How?** | Description how |
