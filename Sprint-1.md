@@ -136,7 +136,7 @@ Questions that help the business to understand how they can make profit or take 
 Questions that are meant to answer more than one topic from the other four types.
 
 * Is there a correlation between the OS of the user and app performance (e.g., crashes or slow loading times)?
-* 2
+* What are the cores functionalities that should be kept active in the event of an emergency environment, such as not having access to cellular networks?
 
 # VD Map
 ![The Visualization-Data map](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/RESQ.drawio.png)
