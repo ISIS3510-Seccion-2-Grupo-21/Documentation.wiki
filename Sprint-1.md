@@ -157,14 +157,14 @@ Questions that are meant to answer more than one topic from the other four types
 | **what?** | Report the incident, providing details and evidence through the application. |
 | **why?** | To contribute to maintaining a safe and respectful campus environment. |
 
-| **Functional Scenario** | As a brigade member during an emergency, I want to be able to consult the application to find points where brigade members are needed. |
+| **Functional Scenario** | Camilo, As a brigade member during an emergency, wants to be able to consult the application to find points where brigade members are needed. |
 |---------------------|----------------------------- |
 | **Who?** | Description who |
 | **How?** | Description how |
 | **what?** | Description what |
 | **why?** | Description why |
 
-| **Functional Scenario** | Functional Scenario number 4 |
+| **Functional Scenario** | Daniela, He wants to be able to check the updates of his MAAD process through the application. |
 |---------------------|----------------------------- |
 | **Who?** | Description who |
 | **How?** | Description how |
