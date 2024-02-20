@@ -243,14 +243,14 @@ Questions that are meant to answer more than one topic from the other four types
 **Changes in the context** | The incident report is left incomplete. |
 **System reaction** | The app sends a push notification to remind the user to complete the incident report or provides an option to resume the reporting process |
 
-**Scenario Name** | Scenario number 3 |
+**Scenario Name** | Lost comunication to the applicaction servers |
 ------------ | ----------------- |
 **Quality Attributes** | Description Quality Attributes |
 **App status and context** | Description App status and context |
 **Changes in the context** | Description Changes in the context|
 **System reaction** | Description Changes in the context|
 
-**Scenario Name** | Scenario number 4 |
+**Scenario Name** | Attend to acces information of a student that hace MAAD proces active |
 ------------ | ----------------- |
 **Quality Attributes** | Description Quality Attributes |
 **App status and context** | Description App status and context |
