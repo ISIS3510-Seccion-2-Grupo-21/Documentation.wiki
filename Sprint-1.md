@@ -159,14 +159,14 @@ Questions that are meant to answer more than one topic from the other four types
 
 | **Functional Scenario** | Camilo, As a brigade member during an emergency, wants to be able to consult the application to find points where brigade members are needed. |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | Camilo |
+| **How?** | By accessing the application and selecting the "Current Incidents" feature.|
+| **what?** | Consulting current incidents, obtaining detailed information about the incident through the application. |
+| **why?** | In order to respond to an emergency and help colleagues or university staff to stay safe. |
 
-| **Functional Scenario** | Daniela, He wants to be able to check the updates of his MAAD process through the application. |
+| **Functional Scenario** | "Daniela wants to receive notifications about updates on the different active MAAD cases she has active" |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
+| **Who?** | Daniela |
 | **How?** | Description how |
 | **what?** | Description what |
 | **why?** | Description why |
