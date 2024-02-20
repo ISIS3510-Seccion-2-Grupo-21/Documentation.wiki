@@ -19,9 +19,154 @@ The revenue model for our app will primarily rely on three different activities:
 Our main source of revenue revolves around building strong partnerships with universities. This includes working closely with academic departments, student services, and administrative units. These partnerships may lead to special features for students, faculty, and staff, creating a valuable ecosystem within the app. Universities can take advantage of the app's ability to improve communication during emergencies, boost campus safety, and nurture a sense of community. In exchange, these partnerships could include a mutually agreed upon financial contribution, ensuring the app's sustainability and ongoing enhancement.
 
 **2. Donations:**
-Recognizing the social impact and critical nature of our app, we will adopt a revenue model based on donations. This will involve engaging with alumni, local businesses, and philanthropic individuals who are dedicated to promoting campus safety and effective emergency communication. We will strategically plan donation drives and campaigns, highlighting the app's positive impact on the university community's welfare. Users will be encouraged to make voluntary contributions, and donors will be r|Daniela wants to receive notifications about updates on the different active MAAD cases she cunrrently has active. |
+Recognizing the social impact and critical nature of our app, we will adopt a revenue model based on donations. This will involve engaging with alumni, local businesses, and philanthropic individuals who are dedicated to promoting campus safety and effective emergency communication. We will strategically plan donation drives and campaigns, highlighting the app's positive impact on the university community's welfare. Users will be encouraged to make voluntary contributions, and donors will be recognized and acknowledged within the app.
+
+**3. Data Benefits:**
+Unlike traditional data monetization, where user data is sold, our approach focuses on leveraging anonymized data to provide valuable insights to the university. Strict adherence to privacy agreements and service level agreements (SLA) ensures user trust and compliance with data protection regulations. Universities can utilize aggregated, anonymized data to improve campus infrastructure, emergency response plans, and overall student experience. Revenue generated from providing such insights will contribute to the financial sustainability of the app without compromising user privacy.
+
+This revenue model is designed with a long-term vision, aligning with the app's mission to enhance safety and communication within the university community. The success of this model is contingent on building strong relationships with the university, fostering a culture of philanthropy, and ensuring responsible and ethical use of user data. As we embark on this endeavor, we anticipate positive financial outcomes, aligning with our commitment to delivering a secure and effective communication platform for brigade students and emergency situations.
+
+## Cost model
+The Cost model of the development is based on:
+
+### Workforce
+
+* Business Analyst Jr: It's responsibility will be Requirement gathering, market analysis, and project planning.
+* Data Engineer Jr.: It's responsibility will be Design and implement data solutions, manage databases.
+* Developer Jr.: It's responsibility will be Writing code, implementing features.
+* Data Scientist Jr.: It's responsibility will be Analyzing and interpreting complex data sets.
+* (QA Engineer) Tester Jr.: It's responsibility will be Testing and quality assurance.
+* Software Developer: It's responsibility will be Senior-level coding, architecture design.
+* UI/UX Designer: It's responsibility will be Designing the user interface and user experience.
+* Senior Software Developer / Project Manager: It's responsibility will be Senior-level development, project management.
+
+### Platforms:
+* App Store
+* Google Store
+
+### Infrastructure:
+* Azure SQL Database
+* Azure App Services
+* Azure Virtual Machines
+
+### Additional costs
+Licensing fees for development tools.
+Miscellaneous expenses.
+Total Cost of App Development:
+
+Total Cost = (Workforce Costs) + (Platform Costs) + (Infrastructure Costs) + (Additional Costs)
+
+# Problem Alternative Solution (PAS)
+
+| Problem | Alternative | Solution |
+----------|-------------|----------|
+I'm worried about the misinformation surrounding evacuation drills and safety measures that students encounter daily.| Encourage people to assist to the courses that the university offer.| A platform that contains the necessary information to understand the safety measures and courses that are offered in the university.|
+I'm worried about the time that takes to communicate to a brigade student when an emergency happens.| Every brigade student has a radio.| A mobile app that follows the protocols to communicate the risk center and the brigadier students at the same time.|
+Current communication channels between students and brigadiers lack efficiency, leading to delays in responding to emergencies on campus.| Current channels of communication with the brigade.|  By providing a direct and streamlined communication channel, the app enhances notification and response times to various situations, improving campus safety overall.|
+Sometimes students who encounter problems on campus do not know how to use the MAAD protocol.| The current web sites have the appropriate information to be able to use MAAD protocol. |The app will provide a space with which you can use the MAAD protocol in a simple and fast way to solve this kind of problems.|
+Most students don't know how to contact the brigade when there is an emergency, and rely in professors to seek for help.| Ask the security personnel for help, or use the phones located in every classroom.| The app provides both direct communication and contact information to guarantee the students can reach the brigade eficiently.|
+Students who want to volunteer and be part of the brigade find very few information related to the enrollment process.| Contact the student brigade directly through their social media and wait for an answer.| The app contains clear information about the requirements, functions and nexts steps related to becoming part of the student brigade.|
+I need a way to stay informed about evacuations occurring at the university in real-time, regardless of where I am. | Currently, in addition to the audible alarms on campus, I can know that an evacuation is in progress through teachers or by seeing that other students are evacuating.| An app that offers real-time notifications with precise information about ongoing evacuations. These notifications could be displayed on the cellphone screen and continue to sound or vibrate until the student deactivates them. Additionally, they could specify whether the evacuation is campus-wide or limited to a specific building,  alongside with the nearest safe point.|
+I need a faster way to contact my MAAD advisor in case I have new information or questions about my case.|Contact my MAAD advisor via email or by scheduling an in-person appointment.|A chat feature facilitating communication between assigned advisors and students handling MAAD cases would significantly enhance interaction and response times. Such a tool proves advantageous given the advisor's responsibility for guiding and supporting students through the process.|
+During an emergency, I'm concerned about the communication among brigadiers, which can affect the coordination and effectiveness of assistance.| The brigadiers will go to the nearest location where they identify an emergency.| The application can operate using the university's local networks even if they are not connected to the external internet. Additionally, the app could display designated zones for each brigadier to better coordinate.|
+Students want to know how to be prepared and what to do in the case of an emergency. | Students rely on information they hear on the internet that may or may not be accurate. | Provide fact-checked information on what to do in emergencies and how to be prepared.|
+Students want an easy way to provide feedback about the MAAD process.| Communicate directly with MAAD advisors.| Provide a quick survey in the application after a MAAD case is marked as closed.
+|Students want an easy way to provide feedback on brigadiers and emergency responses.| Communicate directly with brigadiers.| Provide a quick survey in the application after an emergency case is marked as closed.|
+
+# Context Canvas
+![Context Canvas](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/Context_Canvas.png)
+
+# Personas
+
+Persona 1: Brigade students | Persona 2: University Student |
+:--------------------------:|:---------:|
+![Persona 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png)| ![Persona 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juan.png)
+
+Persona 3: Los Andes professor | Persona 4: Analytics persona |
+:--------------------------:|:---------:|
+![Persona 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juana.png)| ![Analytics Pesona](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Analitica.png) 
+
+
+Links to personas: 
+[Persona 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/ALEJANDRO_PERSONA.png), [Persona 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juan.png), [Persona 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juana.png), [Analytics Pesona](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Analitica.png)
+
+# Empathy Maps
+Empathy map 1: Brigade Student | Empathy map 2: Professor Student
+:------------:|:-------------:
+![EM 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Students_Brigadier_EM.png)| ![EM 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Empathy%20map%20Professor.png)
+
+Empathy map 3: university | Empathy map 4: Exchange Student
+:------------:|:-------------:
+![EM 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/empathy%20map%20university.png)| ![EM 4](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/empathy_map_exchange_student.png)
+
+Empathy map 5: Student | Empathy map 6: Administrative Brigadier
+:--------------------:|:-----------------------------------:
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Empathy%20map%20-%20Student.png" width="450"/> | <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%203/Copia%20de%20Sees.png" width="450"/>
+
+# Business Questions
+## Type 1 (App's Telemetry):
+Questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc.
+
+* What is the most common cause of app crashes at peak hours?
+* 2
+
+## Type 2 (Direct User Experience):
+Questions that focus on improving user experience in the daily usage/interaction.
+
+* Which users spend the most time on the app? Which users spend the least?
+* How many clicks does it take the user to contact the student brigade through the app?
+* How frequently are students utilizing the chat feature to communicate with the student brigade on a daily basis?
+* How frequently do students engage with evacuation notifications, and does this affect their response time during drills or real emergencies?
+
+## Type 3 (Feature Analysis):
+Questions that help the business to decide about the implementation of a new feature, or removal/update of an existing one.
+
+* Which core functionalities are not being used in the app in the last six months?
+* What types of campus safety news and tips are most accessed by the university community, and are there any emerging trends or topics that could inform future content creation?
+* Are there any emerging trends or user feedback indicating a demand for additional safety-related features beyond the current offerings?
+* 4
+
+## Type 4 (Benefits from Data):
+Questions that help the business to understand how they can make profit or take advantage from its data with third party companies.
+
+* How frequently are students utilizing the evacuation alerts feature during emergency situations, and what is the average response time for students to acknowledge these alerts?
+* Are there opportunities to analyze the data to identify trends in emergency incidents and allocate resources more effectively?
+
+## Type 5 (Mixed Business Questions):
+Questions that are meant to answer more than one topic from the other four types.
+
+* Is there a correlation between the OS of the user and app performance (e.g., crashes or slow loading times)?
+* 2
+
+# VD Map
+![The Visualization-Data map](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/RESQ.drawio.png)
+
+# Functional Scenarios
+
+| **Functional Scenario** | Alejandro, as a registered brigadier, during a campus-wide emergency evacuation, wants to use the application to quickly communicate with all students, providing real-time updates and instructions to ensure a smooth evacuation process. |
 |---------------------|----------------------------- |
-| **Who?** | Daniela |
+| **Who?** | Alejandro |
+| **How?** |  By accessing the integrated notification feature and selecting the campus-wide emergency channel |
+| **what?** | Send real-time updates and instructions to all students using the application. |
+| **why?** | To ensure a coordinated and efficient evacuation process during emergencies. |
+
+| **Functional Scenario** | Alex, a student, when witnessing an on-campus incident of misconduct, wants to use the application to report it promptly to the university authorities, ensuring swift action is taken. |
+|---------------------|----------------------------- |
+| **Who?** | Alex |
+| **How?** | By accessing the application and selecting the "Report Incident" feature. |
+| **what?** | Report the incident, providing details and evidence through the application. |
+| **why?** | To contribute to maintaining a safe and respectful campus environment. |
+
+| **Functional Scenario** | Camilo, As a brigade member during an emergency, wants to be able to consult the application to find points where brigade members are needed. |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
+| **How?** | Description how |
+| **what?** | Description what |
+| **why?** | Description why |
+
+| **Functional Scenario** | Daniela, He wants to be able to check the updates of his MAAD process through the application. |
+|---------------------|----------------------------- |
+| **Who?** | Description who |
 | **How?** | Description how |
 | **what?** | Description what |
 | **why?** | Description why |
