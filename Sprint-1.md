@@ -167,9 +167,9 @@ Questions that are meant to answer more than one topic from the other four types
 | **Functional Scenario** | "Daniela wants to receive notifications about updates on the different active MAAD cases she has active" |
 |---------------------|----------------------------- |
 | **Who?** | Daniela |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **How?** | Through notifications on her phone sent by the app whenever there is an update. |
+| **what?** | To be notified of changes and updates in her current MAAD processes. |
+| **why?** | In order to verify the effectiveness of her MAAD processes and feel safer at the university. |
 
 | **Functional Scenario** | Functional Scenario number 5 |
 |---------------------|----------------------------- |
