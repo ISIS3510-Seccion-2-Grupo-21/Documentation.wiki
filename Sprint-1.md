@@ -164,7 +164,7 @@ Questions that are meant to answer more than one topic from the other four types
 | **what?** | Consulting current incidents, obtaining detailed information about the incident through the application. |
 | **why?** | In order to respond to an emergency and help colleagues or university staff to stay safe. |
 
-| **Functional Scenario** | "Daniela wants to receive notifications about updates on the different active MAAD cases she has active" |
+| **Functional Scenario** | Daniela wants to receive notifications about updates on the different active MAAD cases she has active |
 |---------------------|----------------------------- |
 | **Who?** | Daniela |
 | **How?** | Through notifications on her phone sent by the app whenever there is an update. |
@@ -250,12 +250,12 @@ Questions that are meant to answer more than one topic from the other four types
 **Changes in the context** | The application is experiencing difficulties connecting to external services and APIs.|
 **System reaction** | The application continues to provide some core features needed during an emergency by utilizing the university's internal network to share necessary information with the servers or by working offline.|
 
-**Scenario Name** | Attend to acces information of a student that hace MAAD proces active |
+**Scenario Name** | Availability while the university is open. |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Availability |
+**App status and context** | Normal App Operation |
+**Changes in the context** | The university opens to start the academic day.|
+**System reaction** | The functionalities associated with the immediate management of emergencies within the campus must come into operation and be available 100% of the time while the university is open|
 
 **Scenario Name** | A campus emergency that requires evacuation |
 ------------ | ----------------- |
