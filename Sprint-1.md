@@ -178,12 +178,12 @@ Questions that are meant to answer more than one topic from the other four types
 | **what?** | Consult information related to the enrollment and responsabilities of members of the student brigade.|
 | **why?** | Because he is interested in being part of the brigade, and wants to understand both the process and what his responsabilities would be. |
 
-| **Functional Scenario** | Functional Scenario number 6 |
+| **Functional Scenario** | "Santiago wants to recall information related to emergencies and indentify in which buildings the risk is higher" |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | Santiago, the app's data administrator |
+| **How?** | Through the analytics pipeline available in the aplication |
+| **what?** | Indentify trends in the data to determine in which buildings the risk of an emergency is higher. |
+| **why?** | To take appropiate measures in terms of map distribution of the members of the student brigade. |
 
 | **Functional Scenario** | Functional Scenario number 7 |
 |---------------------|----------------------------- |
