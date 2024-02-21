@@ -264,12 +264,12 @@ Questions that are meant to answer more than one topic from the other four types
 **Changes in the context** | The application is overloaded with notifications of an emergency|
 **System reaction** | The app must deliver push notifications to all registered users within 5 seconds of receiving a report. This ensures that users receive timely updates and instructions from campus security to stay safe and evacuate if necessary.|
 
-**Scenario Name** | Scenario number 6 |
+**Scenario Name** | Fast alert system during a emergency |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Usability |
+**App status and context** | Normal App Operation |
+**Changes in the context** | Emergency ocurrs, and the app's user feels stressed |
+**System reaction** | The app's intuitive interface guides the user through the reporting process with clear instructions and minimal steps, ensuring that the emergency response is swift and effective.|
 
 **Scenario Name **| Scenario number 7 |
 ------------ | ----------------- |
