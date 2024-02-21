@@ -171,12 +171,12 @@ Questions that are meant to answer more than one topic from the other four types
 | **what?** | To be notified of changes and updates in her current MAAD processes. |
 | **why?** | In order to verify the effectiveness of her MAAD processes and feel safer at the university. |
 
-| **Functional Scenario** | Functional Scenario number 5 |
+| **Functional Scenario** | "Martin wants to search for information regarding the process of enrolling into the student brigade" |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | Martin, a Universidad de Los Andes student |
+| **How?** | Through the application and the "Student Brigade" information feature. |
+| **what?** | Consult information related to the enrollment and responsabilities of members of the student brigade.|
+| **why?** | Because he is interested in being part of the brigade, and wants to understand both the process and what his responsabilities would be. |
 
 | **Functional Scenario** | Functional Scenario number 6 |
 |---------------------|----------------------------- |
