@@ -257,12 +257,12 @@ Questions that are meant to answer more than one topic from the other four types
 **Changes in the context** | Description Changes in the context|
 **System reaction** | Description Changes in the context|
 
-**Scenario Name** | Scenario number 5 |
+**Scenario Name** | A campus emergency that requires evacuation |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Performance |
+**App status and context** | Normal app operation, there is an emergency in the campus  |
+**Changes in the context** | The application is overloaded with notifications of an emergency|
+**System reaction** | The app must deliver push notifications to all registered users within 5 seconds of receiving a report. This ensures that users receive timely updates and instructions from campus security to stay safe and evacuate if necessary.|
 
 **Scenario Name** | Scenario number 6 |
 ------------ | ----------------- |
