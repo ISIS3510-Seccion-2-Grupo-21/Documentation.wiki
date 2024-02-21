@@ -243,7 +243,7 @@ Questions that are meant to answer more than one topic from the other four types
 **Changes in the context** | The incident report is left incomplete. |
 **System reaction** | The app sends a push notification to remind the user to complete the incident report or provides an option to resume the reporting process |
 
-**Scenario Name** | Lost comunication to the applicaction servers |
+**Scenario Name** | Lost comunication to the external internet |
 ------------ | ----------------- |
 **Quality Attributes** | Eventual connectivity, resilience and availability |
 **App status and context** | In a campus emergency, the application loses connectivity with external networks, such as the mobile network. |
