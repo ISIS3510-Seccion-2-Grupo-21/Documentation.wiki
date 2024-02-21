@@ -245,10 +245,10 @@ Questions that are meant to answer more than one topic from the other four types
 
 **Scenario Name** | Lost comunication to the applicaction servers |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Eventual connectivity, resilience and availability |
+**App status and context** | In a campus emergency, the application loses connectivity with external networks, such as the mobile network. |
+**Changes in the context** | The application is experiencing difficulties connecting to external services and APIs.|
+**System reaction** | The application continues to provide some core features needed during an emergency by utilizing the university's internal network to share necessary information with the servers or by working offline.|
 
 **Scenario Name** | Attend to acces information of a student that hace MAAD proces active |
 ------------ | ----------------- |
