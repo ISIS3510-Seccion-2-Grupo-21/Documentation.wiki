@@ -178,26 +178,26 @@ Questions that are meant to answer more than one topic from the other four types
 | **what?** | Consult information related to the enrollment and responsabilities of members of the student brigade.|
 | **why?** | Because he is interested in being part of the brigade, and wants to understand both the process and what his responsabilities would be. |
 
-| **Functional Scenario** | "Santiago wants to recall information related to emergencies and indentify in which buildings the risk is higher" |
+| **Functional Scenario** | "Santiago wants to recall information related to emergencies and identify in which buildings the risk is higher" |
 |---------------------|----------------------------- |
 | **Who?** | Santiago, the app's data administrator |
 | **How?** | Through the analytics pipeline available in the aplication |
-| **what?** | Indentify trends in the data to determine in which buildings the risk of an emergency is higher. |
+| **what?** | Identify trends in the data to determine in which buildings the risk of an emergency is higher. |
 | **why?** | To take appropiate measures in terms of map distribution of the members of the student brigade. |
 
-| **Functional Scenario** | Functional Scenario number 7 |
+| **Functional Scenario** |  Juan wants to be able to call help quickly in a medical emergency. |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | Juan, a student with a medical condition |
+| **How?** | Through the application's emergency features |
+| **what?** | Quickly call for the help of a brigadier no matter where they are on campus. |
+| **why?** | In order to reduce the chance of the medical emergency getting worse due to delays in medical attention.|
 
-| **Functional Scenario** | Functional Scenario number 8 |
+| **Functional Scenario** | John, an international student, wants to be able to browse emergency information in a way that they can understand. |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | John, an international student.|
+| **How?** | By browsing information that is easily understandable for international students. |
+| **what?** | Articles written specifically for international students |
+| **why?** | Because it can be difficult for international students to understand emergency procedures, which can cause anxiety. |
 
 | **Functional Scenario** | Functional Scenario number 9 |
 |---------------------|----------------------------- |
