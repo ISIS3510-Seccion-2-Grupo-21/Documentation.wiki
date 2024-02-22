@@ -199,19 +199,19 @@ Questions that are meant to answer more than one topic from the other four types
 | **what?** | Articles written specifically for international students |
 | **why?** | Because it can be difficult for international students to understand emergency procedures, which can cause anxiety. |
 
-| **Functional Scenario** | Functional Scenario number 9 |
+| **Functional Scenario** | alejandro the leader of the university's brigade wants to know how the brigade performed during a drill or an emergency.  |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | alejandro the leader of the university's brigade. |
+| **How?** |ideally you want to see in the application how the situation was reported and what meetings points were used. |
+| **what?** | would be by post or publications made by the brigadistas in the application |
+| **why?** | Because This way it is possible to analyze performance and some metting points that were not used in order to design routes to them.  |
 
-| **Functional Scenario** | Functional Scenario number 10 |
+| **Functional Scenario** | carlos a student who wants to know some protocols and is looking for training to become a brigadista. |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | carlos is a university student |
+| **How?** | carlos is trying to find some protocols that are used in the univerisity and how to join to the brigade |
+| **what?** | carlos would like to find a post with this information and make questions to some student-brigadiers |
+| **why?** | beacuase he wants to join to the brigade  |
 
 | **Functional Scenario** | Functional Scenario number 11 |
 |---------------------|----------------------------- |
