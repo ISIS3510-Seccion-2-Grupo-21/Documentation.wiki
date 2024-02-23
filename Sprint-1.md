@@ -303,7 +303,7 @@ Questions that are meant to answer more than one topic from the other four types
 ------------ | ----------------- |
 **Quality Attributes** | Scalability, reliability|
 **App status and context** | App is in use during a campus-wide emergency. |
-**Changes in the context** | UA sudden surge in users accessing the app during an emergency affecting the entire campus.|
+**Changes in the context** | A sudden surge in users accessing the app during an emergency affecting the entire campus.|
 **System reaction** | The app dynamically scales its server capacity to accommodate increased traffic, ensuring that all users can access critical features without experiencing delays or service interruptions. It also employs caching mechanisms to optimize the delivery of frequently accessed content and reduce the load on the server infrastructure.|
 
 **Scenario Name** | User-friendly interface for reporting emergencies |
