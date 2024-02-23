@@ -84,7 +84,7 @@ Persona 1: Brigade students | Persona 2: University Student |
 
 Persona 3: Los Andes professor | Persona 4: Analytics persona |
 :--------------------------:|:---------:|
-![Persona 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juana.png)| ![Analytics Pesona](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Analitica.png) 
+![Persona 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Persona_Juana.png)| ![Analytics Pesona](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/Persona%20Analytics.png) 
 
 
 Links to personas: 
