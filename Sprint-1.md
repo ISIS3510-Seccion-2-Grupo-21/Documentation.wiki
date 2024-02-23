@@ -147,7 +147,7 @@ Questions that are meant to answer more than one topic from the other four types
 * How retrieving data during a campus emergency can impact evacuation route optimization for users?
 
 # VD Map
-![The Visualization-Data map](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/RESQ.drawio.png)
+![The Visualization-Data map](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/RESQV2.drawio.png)
 
 # Functional Scenarios
 
