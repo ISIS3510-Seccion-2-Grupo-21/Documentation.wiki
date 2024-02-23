@@ -12,7 +12,7 @@ Lastly, the application will feature campus safety news and tips that can be val
 # Value Proposal and Revenue model & Cost Model
 
 ## Value Proposal
-The app's value proposition lies in its comprehensive integration and centralization of safety functionalities, offering a streamlined and reliable platform for effective communication during emergencies compared to alternatives such as WhatsApp or email.
+The app's value proposition lies in its comprehensive integration and centralization of safety functionalities, offering a streamlined and reliable platform for effective communication during emergencies compared to alternatives such as WhatsApp or email, which are currently employed for such purposes.
 
 While messaging platforms like WhatsApp or email provide basic communication channels, our app goes beyond by offering dedicated features tailored specifically for campus safety. By centralizing all safety functionalities within a single app, we ensure that students have easy access to essential tools such as reporting emergencies to the student brigade, lodging MAAD cases, and receiving timely notifications of evacuations.
 
