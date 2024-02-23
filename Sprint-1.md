@@ -115,8 +115,8 @@ Questions that focus on improving user experience in the daily usage/interaction
 
 * Which users spend the most time on the app? Which users spend the least?
 * How many clicks does it take the user to contact the student brigade through the app?
-* How frequently are students utilizing the chat feature to communicate with the student brigade on a daily basis?
 * How frequently do students engage with evacuation notifications, and does this affect their response time during drills or real emergencies?
+* During an emergency on campus, how many active users does the application have?
 
 ## Type 3 (Feature Analysis):
 Questions that help the business to decide about the implementation of a new feature, or removal/update of an existing one.
@@ -124,7 +124,7 @@ Questions that help the business to decide about the implementation of a new fea
 * Which core functionalities are not being used in the app in the last six months?
 * What types of campus safety news and tips are most accessed by the university community, and are there any emerging trends or topics that could inform future content creation?
 * Are there any emerging trends or user feedback indicating a demand for additional safety-related features beyond the current offerings?
-* 4
+* How frequently are students utilizing the chat feature to communicate with the student brigade on a daily basis?
 
 ## Type 4 (Benefits from Data):
 Questions that help the business to understand how they can make profit or take advantage from its data with third party companies.
@@ -136,7 +136,7 @@ Questions that help the business to understand how they can make profit or take 
 Questions that are meant to answer more than one topic from the other four types.
 
 * Is there a correlation between the OS of the user and app performance (e.g., crashes or slow loading times)?
-* What are the cores functionalities that should be kept active in the event of an emergency environment, such as not having access to cellular networks?
+* How retrieving data during a campus emergency can impact evacuation route optimization for users?
 
 # VD Map
 ![The Visualization-Data map](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/Micro%20Sprint%204/RESQ.drawio.png)
