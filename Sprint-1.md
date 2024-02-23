@@ -213,19 +213,19 @@ Questions that are meant to answer more than one topic from the other four types
 | **what?** | carlos would like to find a post with this information and make questions to some student-brigadiers |
 | **why?** | beacuase he wants to join to the brigade  |
 
-| **Functional Scenario** | Functional Scenario number 11 |
+| **Functional Scenario** | Laura, a teaching assistant, wants to report a safety concern she noticed in the laboratory during a class session. |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | Laura, a teaching assistant. |
+| **How?** | By accessing the application and selecting the "Report Safety Concern" feature in the newsfeed. |
+| **what?** | Laura wants to report the safety concern, providing details and possibly attaching photos for clarity. |
+| **why?** | To ensure the safety of students and faculty members using the laboratory and to prevent potential accidents or mishaps. |
 
-| **Functional Scenario** | Functional Scenario number 12 |
+| **Functional Scenario** | Isabella, a student with disabilities, wants to ensure accessibility during emergency evacuations. |
 |---------------------|----------------------------- |
-| **Who?** | Description who |
-| **How?** | Description how |
-| **what?** | Description what |
-| **why?** | Description why |
+| **Who?** | Isabella, a student with disabilities. |
+| **How?** | By accessing the application's accessibility features. |
+| **what?** | Isabella wants to find information on accessible evacuation routes and protocols tailored to her needs. |
+| **why?** | To ensure her safety and well-being during emergency situations, considering her unique mobility requirements. |
 
 # Quality Scenarios
 
