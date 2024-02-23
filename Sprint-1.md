@@ -299,19 +299,19 @@ Questions that are meant to answer more than one topic from the other four types
 **Changes in the context** | Description Changes in the context|
 **System reaction** | Description Changes in the context|
 
-**Scenario Name** | Scenario number 11 |
+**Scenario Name** | Efficient resource utilization during high-traffic situations |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Scalability, reliability|
+**App status and context** | App is in use during a campus-wide emergency. |
+**Changes in the context** | UA sudden surge in users accessing the app during an emergency affecting the entire campus.|
+**System reaction** | The app dynamically scales its server capacity to accommodate increased traffic, ensuring that all users can access critical features without experiencing delays or service interruptions. It also employs caching mechanisms to optimize the delivery of frequently accessed content and reduce the load on the server infrastructure.|
 
-**Scenario Name** | Scenario number 12 |
+**Scenario Name** | User-friendly interface for reporting emergencies |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Usability, accessibility |
+**App status and context** | Normal app operation. |
+**Changes in the context** | User encounters an emergency and needs to report it quickly.|
+**System reaction** | The app provides a streamlined and intuitive interface for reporting emergencies to the student brigade through the chat, with clear prompts and easily accessible options. Additionally, it offers voice command functionality for users with limited mobility or vision impairments to report emergencies hands-free.|
 
 # Ethics Component
 In the following video we have all reflected and talked about the personal ethical concerns, the professional ethical concerns, the environmental and social concerns of our product and the ethical implications of our product in the world and the people.
