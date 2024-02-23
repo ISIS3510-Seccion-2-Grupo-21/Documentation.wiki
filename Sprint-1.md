@@ -285,12 +285,12 @@ Questions that are meant to answer more than one topic from the other four types
 **Changes in the context** | Accelerometer reads a large change, which could correspond to a fall or other incident|
 **System reaction** | App prompts the user and asks if they need help. In case the user is unresponsive, help is called after a timeout.|
 
-**Scenario Name** | Scenario number 9 |
+**Scenario Name** |  Multilingual Support during Emergencies |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Accessibility |
+**App status and context** | Normal app function |
+**Changes in the context** | The university campus has foreign students who some may not be very familiar with the language|
+**System reaction** |  provide multilingual support, offering emergency notifications, instructions and assistance in multiple languages to ensure that all users can understand and respond appropriately to the situation.|
 
 **Scenario Name** | Scenario number 10 |
 ------------ | ----------------- |
