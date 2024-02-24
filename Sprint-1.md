@@ -116,14 +116,14 @@ Empathy map 5: Student | Empathy map 6: Administrative Brigadier
 Questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc.
 
 * What is the most common cause of app crashes at peak hours?
-* 2
+* How many users download the application per month?
 
 ## Type 2 (Direct User Experience):
 Questions that focus on improving user experience in the daily usage/interaction.
 
 * Which users spend the most time on the app? Which users spend the least?
 * How many clicks does it take the user to contact the student brigade through the app?
-* How frequently do students engage with evacuation notifications, and does this affect their response time during drills or real emergencies?
+* Which are the most used functionalities in the last month?
 * During an emergency on campus, how many active users does the application have?
 
 ## Type 3 (Feature Analysis):
@@ -133,6 +133,7 @@ Questions that help the business to decide about the implementation of a new fea
 * What types of campus safety news and tips are most accessed by the university community, and are there any emerging trends or topics that could inform future content creation?
 * Are there any emerging trends or user feedback indicating a demand for additional safety-related features beyond the current offerings?
 * How frequently are students utilizing the chat feature to communicate with the student brigade on a daily basis?
+* How frequently do students engage with evacuation notifications, and does this affect their response time during drills or real emergencies?
 
 ## Type 4 (Benefits from Data):
 Questions that help the business to understand how they can make profit or take advantage from its data with third party companies.
