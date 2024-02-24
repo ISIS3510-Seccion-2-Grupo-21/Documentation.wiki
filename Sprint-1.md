@@ -145,7 +145,11 @@ Questions that help the business to understand how they can make profit or take 
 Questions that are meant to answer more than one topic from the other four types.
 
 * Is there a correlation between the OS of the user and app performance (e.g., crashes or slow loading times)?
+> Type 1 as it is talking about the performance of the app
+> Type 3 as we are relating the experience of the application based on the performance
 * How retrieving data during a campus emergency can impact evacuation route optimization for users?
+> Type 4 as it finds value on recollecting the data and making comparisons
+> Type 2 as it measures the experience of the user while using the app
 
 # VD Map
 ![The Visualization-Data map](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%201/RESQV2.drawio.png)
