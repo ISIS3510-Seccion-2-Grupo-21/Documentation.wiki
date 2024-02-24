@@ -330,6 +330,5 @@ Questions that are meant to answer more than one topic from the other four types
 In the following video we have all reflected and talked about the personal ethical concerns, the professional ethical concerns, the environmental and social concerns of our product and the ethical implications of our product in the world and the people.
 
 Link to the video:
-https://uniandes-my.sharepoint.com/:v:/g/personal/s_latorre_uniandes_edu_co/EXhw5ZFdKI1Jv3DVz3-HL94BpxmYSAl291AENDLZfvJmfg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Ytvkaa
 
-[Ethics Component]()
+[Ethics Component](https://uniandes-my.sharepoint.com/:v:/g/personal/s_latorre_uniandes_edu_co/EXhw5ZFdKI1Jv3DVz3-HL94BpxmYSAl291AENDLZfvJmfg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Ytvkaa)
