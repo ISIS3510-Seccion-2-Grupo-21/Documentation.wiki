@@ -305,12 +305,12 @@ Questions that are meant to answer more than one topic from the other four types
 **Changes in the context** | The university campus has foreign students who some may not be very familiar with the language|
 **System reaction** |  provide multilingual support, offering emergency notifications, instructions and assistance in multiple languages to ensure that all users can understand and respond appropriately to the situation.|
 
-**Scenario Name** | Scenario number 10 |
+**Scenario Name** | Chat support in a emergency |
 ------------ | ----------------- |
-**Quality Attributes** | Description Quality Attributes |
-**App status and context** | Description App status and context |
-**Changes in the context** | Description Changes in the context|
-**System reaction** | Description Changes in the context|
+**Quality Attributes** | Usability |
+**App status and context** | Normal app operation, there is an emergency in the campus |
+**Changes in the context** | A student is in a situation where he/she needs help or needs to be attended to by the brigade members|
+**System reaction** | The app features an in-app chat support function that allows users to communicate directly with campus security personnel or emergency responders in real-time. Users can ask questions, request assistance or guidance during an emergency.|
 
 **Scenario Name** | Efficient resource utilization during high-traffic situations |
 ------------ | ----------------- |
