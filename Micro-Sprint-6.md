@@ -4,7 +4,15 @@ The app distinguishes itself through its comprehensive integration and centraliz
 
 # Design decisions
 ## Color palette
+The color palette chosen for the app utilizes a balanced blend of whites, blacks, and subtle grays to convey a sense of purity, formality, and sophistication. The whites symbolize transparency and openness, enhancing clarity and ease of navigation. The deep blacks provide a serious and secure atmosphere, while the dark gray background adds depth and modern aesthetics. The shades of green (#55D280 and #50E182) introduce a touch of alertness, safety, and freshness, creating visual interest without overwhelming the user. The light gray (#EAEAEA) maintains a clean and minimalist backdrop, ensuring readability and balance throughout the interface. This carefully curated palette promotes a professional and trustworthy appearance, aligning seamlessly with the app's commitment to security.
+
+![Color palette](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Color%20palette.png)
 ## Fonts
+Currently in our Prototype we are using "DM Sans" as it looked and fit in with our design choices. Using bold, and normal, to differentiate importance and titles, however we are looking into using thin, extralight, light, regular, medium, semibold, bold, extrabold, and black version of DM Sans to have a broader scope and more options within the same Font. In the following image, taken from [fontpair](https://www.fontpair.co/fonts/dmsans) you can see the font.
+![Font](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/DM%20Sans.png)
 ## Chosen icons
+Logo of the app | Icon for the instruction 1 | Icon for the instruction 2 | Icon for the instruction 3 |
+:---:|:---:|:---:|:---:|
+![Icon](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Logo.png)|![Instruction 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Instruction%201.png)|![instruction 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Instruction%202.png)|![instruction 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Instruction%203.png)|
 ## UI prototype and Navigational patterns
 [Current prototype]()
