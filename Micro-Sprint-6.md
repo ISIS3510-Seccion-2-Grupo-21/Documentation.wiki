@@ -9,8 +9,16 @@ The color palette chosen for the app utilizes a balanced blend of whites, blacks
 ![Color palette](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Color%20palette.png)
 ## Fonts
 Currently in our Prototype we are using "DM Sans" as it looked and fit in with our design choices. Using bold, and normal, to differentiate importance and titles, however we are looking into using thin, extralight, light, regular, medium, semibold, bold, extrabold, and black version of DM Sans to have a broader scope and more options within the same Font. In the following image, taken from [fontpair](https://www.fontpair.co/fonts/dmsans) you can see the font.
-![Font](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/DM%20Sans.png)
+
+<div style="text-align:center;">
+  <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/DM%20Sans.png" alt="Font" width="800">
+</div>
+
+
 ## Chosen icons
+
+The decision behind the minimalist Q in the logo for the app, "resq," signifies a modern and refined design, emphasizing simplicity and user-friendly aesthetics. The Q not only serves as a distinctive identifier but also subtly conveys the app's association with quick and efficient response. The three accompanying icons further enhance the app's functionality. The "Connect with your University's student brigade" icon features interconnected individuals, symbolizing collaboration and unity within the university community. The "Receive evacuation alerts" icon showcases an alert signal, emphasizing the app's vital role in providing timely and crucial information during emergencies. Lastly, the "Report a student" icon portrays a user-friendly interface, promoting a straightforward process for users to report incidents, ensuring a comprehensive approach to safety within the university environment. Together, these icons form a cohesive visual language, reflecting resq's commitment to fostering a secure and connected campus community.
+
 Logo of the app | Icon for the instruction 1 | Icon for the instruction 2 | Icon for the instruction 3 |
 :---:|:---:|:---:|:---:|
 ![Icon](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Logo.png)|![Instruction 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Instruction%201.png)|![instruction 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Instruction%202.png)|![instruction 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Instruction%203.png)|
