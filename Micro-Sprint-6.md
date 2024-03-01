@@ -24,18 +24,20 @@ Logo of the app | Icon for the instruction 1 | Icon for the instruction 2 | Icon
 ![Icon](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Logo.png)|![Instruction 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Instruction%201.png)|![instruction 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Instruction%202.png)|![instruction 3](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Instruction%203.png)|
 
 ## UI prototype and Navigational patterns
-The navigation is mostly linear and will have the following views
+The navigation is mostly linear and will have the following views:
 
 Description of functionalities 1 | Description of functionalities 1| Description of functionalities 1| get started |
 :----:|:----:|:----:|:----:|
 ![First instruction](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Fisrt%20screen.png)|![Second instruction](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Second%20Screen.png)|![third Screen](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Third%20Screen.png)|![fourth screen](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Fourth%20Screen.png)|
 
-After this introduction views to the to the app the user should login and finally interact with the app. This views will look like this
+After this introduction views to the to the app the user should login and finally interact with the app. This views will look like this:
+
 Selecting the university | Log into the app| main View | Chat View |
 :----:|:----:|:----:|:----:|
 ![Selecting the university](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Sixth%20Screen.png)|![Login](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Seventh%20Screen.png)|![Main View](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Eight%20Screen.png)|![Chat View](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Nineth%20Screen.png)|
 
-Finally the most important functionality, the one related to the notifications will be seen as the following.\
+Finally the most important functionality, the one related to the notifications will be seen as the following.
+
 <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Micro%20Sprint%206/Notification%20Screen.png" alt="Notification Screen" height="550"></img>
 
 [Current prototype]()
