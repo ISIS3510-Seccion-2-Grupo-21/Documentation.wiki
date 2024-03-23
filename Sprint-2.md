@@ -36,9 +36,23 @@ Questions that are meant to answer more than one topic from the other four types
 
 # Analytics pipeline
 # Architectural Design
+
 ## Architectural Patterns
+
 ### Swift
+
 ### Flutter
+For our Android development, we've opted for the BLoC architectural pattern. BLoC refers to a Business Logic Component, serving as a design pattern to segregate the presentation layer from the business logic layer. Bloc facilitates state management by responding to input events and adjusting the user interface accordingly. Events, representing input signals like user interactions or network responses, trigger state changes within the Bloc, which acts as an intermediary between the UI and the business logic. The current state of the application, be it loading, error, or success, is managed by the Bloc, while the UI layer, comprised of widgets, remains responsible for rendering based on the current state without directly handling business logic.
+
+![Bloc 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Bloc%201.png)
+
+![Bloc 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Bloc%202.png)
+
+Android class diagram
+![Diagram Classes](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/BLoC.jpg)
+
+In Flutter we implemented it by organizing the repository in 3 main components, the packages, that are the layer in charge of the data and the business logic. The Screens and the Blocs. The blocs are created by using the VScode extension Bloc.
+
 ## Design Patterns
 # Implemented features
 # Ethics video
