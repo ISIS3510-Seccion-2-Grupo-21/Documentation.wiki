@@ -79,7 +79,7 @@ In the Context of MVVM ( Model, View, View Model) in Swiftui, several design pat
 * Singleton pattern in MVVM:ViewModels are often implemented as singletons, ensuring that only one ViewModel instance exists in the entire application. Communication with the Database is only done through the Firebase Manager class.
 
 
-* Delegate pattern in MVVM:¿The Delegate pattern can be used to allow communication between the ViewModel and other parts of the application. For example, a view can act as a delegate to the ViewModel or some other view, allowing the ViewModel to notify the view about important events, such as the completion of an asynchronous task or the selection of an item in a list.
+* Delegate pattern in MVVM:The Delegate pattern can be used to allow communication between the ViewModel and other parts of the application. For example, a view can act as a delegate to the ViewModel or some other view, allowing the ViewModel to notify the view about important events, such as the completion of an asynchronous task or the selection of an item in a list.
 
 # Implemented features
 
