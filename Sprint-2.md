@@ -72,12 +72,12 @@ In the context of BLoC (Business Logic Component) in Flutter, several design pat
 
 In the Context of MVVM ( Model, View, View Model) in Swiftui, several design patterns are commonly used:
 
-*Observer Pattern in MVVM:In MVVM, views subscribe to the ViewModel using the Observer pattern. When the state changes in the ViewModel, the views are automatically notified, allowing them to update their UI accordingly.
+* Observer Pattern in MVVM:In MVVM, views subscribe to the ViewModel using the Observer pattern. When the state changes in the ViewModel, the views are automatically notified, allowing them to update their UI accordingly.
 
-*Singleton pattern in MVVM:In MVVM, ViewModels are often implemented as singletons, ensuring that only one ViewModel instance exists in the entire application. Communication with the Database is only done through the Firebase Manager class.
+* Singleton pattern in MVVM:In MVVM, ViewModels are often implemented as singletons, ensuring that only one ViewModel instance exists in the entire application. Communication with the Database is only done through the Firebase Manager class.
 
 
-*Delegate pattern in MVVM:In MVVM, the Delegate pattern can be used to allow communication between the ViewModel and other parts of the application. For example, a view can act as a delegate to the ViewModel or some other view, allowing the ViewModel to notify the view about important events, such as the completion of an asynchronous task or the selection of an item in a list.
+* Delegate pattern in MVVM:In MVVM, the Delegate pattern can be used to allow communication between the ViewModel and other parts of the application. For example, a view can act as a delegate to the ViewModel or some other view, allowing the ViewModel to notify the view about important events, such as the completion of an asynchronous task or the selection of an item in a list.
 
 # Implemented features
 
