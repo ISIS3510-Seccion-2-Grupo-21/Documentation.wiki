@@ -47,12 +47,12 @@ For our Android development, we've opted for the BLoC architectural pattern. BLo
 ![Bloc 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Bloc%201.png)
 
 ![Bloc 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/Bloc%202.png)
-
-Android class diagram
-![Diagram Classes](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/BLoC.jpg)
 Swiftui class diagram 
 ![Diagram Classes](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/dise%C3%B1o%20de%20arquitetura%20swiftui.drawio.png)
+Android class diagram
+![Diagram Classes](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/BLoC.jpg)
 In Flutter we implemented it by organizing the repository in 3 main components, the packages, that are the layer in charge of the data and the business logic. The Screens and the Blocs. The blocs are created by using the VScode extension Bloc.
+
 
 ## Design Patterns
 
