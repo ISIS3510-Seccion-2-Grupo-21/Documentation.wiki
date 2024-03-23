@@ -1,4 +1,5 @@
 # Business Questions
+For our Business Questions, according to what we discuss in class, we implemented some of them on our own without any third parties, and others we used support on third parties. In total, these sum up over the required ones, however the Firebase based ones are simpler to implement and these are mainly the Type 1. Therefore, we have the following Business Questions implementations.
 
 ## Type 1 (App's Telemetry):
 Questions that are related to crashes, bugs, performance, stability issues, device-related statistics, etc.
