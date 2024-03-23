@@ -43,7 +43,9 @@ Questions that are meant to answer more than one topic from the other four types
 For our iOS development, we have opted for the MVVM (Model View View-Model) architectural pattern. MVVM clearly separates the parts that are in charge of the business logic, MVVM is based on having a modular and scalable structure for our applications. In MVVM, the Model represents data and business logic, the View is responsible for the user interface and data presentation, and the ViewModel acts as a bridge between the View and the Model.
 
 The ViewModel in MVVM allows you to manage the state of the application by responding to input events, such as user interactions or network responses, and adjusting the state of the user interface accordingly. This component is responsible for converting Model data into forms that the View can display and respond to View events, updating the Model as necessary.
-![image](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/84109547/8c82d760-490b-46fc-be72-891bfa1bac1a)
+![MVVM 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/84109547/8c82d760-490b-46fc-be72-891bfa1bac1a)
+![MVVM 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/84109547/67e3e498-749c-4210-b155-79d96d01fde6)
+
 
 ### Flutter
 For our Android development, we've opted for the BLoC architectural pattern. BLoC refers to a Business Logic Component, serving as a design pattern to segregate the presentation layer from the business logic layer. Bloc facilitates state management by responding to input events and adjusting the user interface accordingly. Events, representing input signals like user interactions or network responses, trigger state changes within the Bloc, which acts as an intermediary between the UI and the business logic. The current state of the application, be it loading, error, or success, is managed by the Bloc, while the UI layer, comprised of widgets, remains responsible for rendering based on the current state without directly handling business logic.
