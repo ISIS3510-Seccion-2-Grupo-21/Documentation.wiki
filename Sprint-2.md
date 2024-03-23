@@ -35,6 +35,25 @@ Questions that are meant to answer more than one topic from the other four types
 >Type 4 as it finds value on recollecting the data and making comparisons Type 2 as it measures the experience of the user while using the app
 
 # Analytics pipeline
+
+![Analytics pipeline](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%202/analytics.png)
+
+**Data Source:**
+Firebase services (Realtime Database, Cloud Firestore) are chosen as the data sources since they are the primary sources of data for the application.
+
+**Ingestion and Integration Layer:**
+AWS Glue is used in the ingestion and integration layer because it can handle batch data ingestion and transformation from Firebase into the data warehouse or storage layer.
+
+**Storage layer:**
+Amazon Redshift is chosen as the cloud data warehouse for storing structured data, while Amazon S3 is selected for storing raw or processed data as an object storage solution.
+
+**Processing/Computation Layer:**
+AWS Glue is used for cleaning, joining, and aggregating the data stored in Amazon Redshift or Amazon S3.
+
+**Presentation Layer:**
+Tableau is chosen as the visualization tool. This will collect the results from the processing layer and present them in a dashboard that will help answer business questions.
+
+
 # Architectural Design
 
 ## Architectural Patterns
