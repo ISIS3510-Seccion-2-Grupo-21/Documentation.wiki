@@ -35,5 +35,9 @@ Questions that are meant to answer more than one topic from the other four types
 
 # Analytics pipeline
 # Architectural Design
+## Architectural Patterns
+### Swift
+### Flutter
+## Design Patterns
 # Implemented features
 # Ethics video
