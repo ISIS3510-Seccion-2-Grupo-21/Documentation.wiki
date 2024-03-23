@@ -67,4 +67,5 @@ In the context of BLoC (Business Logic Component) in Flutter, several design pat
 * DAO (Data Access Object) Pattern: DAO pattern is often employed in conjunction with repositories to encapsulate the logic for accessing data from specific data sources, such as databases or network APIs.
 
 # Implemented features
+
 # Ethics video
