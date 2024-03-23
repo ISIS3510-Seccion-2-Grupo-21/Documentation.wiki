@@ -44,7 +44,7 @@ For our iOS development, we have opted for the MVVM (Model View View-Model) arch
 
 The ViewModel in MVVM allows you to manage the state of the application by responding to input events, such as user interactions or network responses, and adjusting the state of the user interface accordingly. This component is responsible for converting Model data into forms that the View can display and respond to View events, updating the Model as necessary.
 ![MVVM 1](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/84109547/8c82d760-490b-46fc-be72-891bfa1bac1a)
-![MVVM 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/84109547/67e3e498-749c-4210-b155-79d96d01fde6)
+![MVVM 2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/84109547/dbc551da-5ca1-44f1-aa85-719bedb9b1be)
 
 
 ### Flutter
