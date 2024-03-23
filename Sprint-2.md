@@ -54,5 +54,16 @@ Android class diagram
 In Flutter we implemented it by organizing the repository in 3 main components, the packages, that are the layer in charge of the data and the business logic. The Screens and the Blocs. The blocs are created by using the VScode extension Bloc.
 
 ## Design Patterns
+
+In the context of BLoC (Business Logic Component) in Flutter, several design patterns are commonly used:
+
+* Observer Pattern: BLoC leverages the observer pattern to notify the UI layer (widgets) of state changes. Widgets subscribe to the BLoC and are notified when the state changes, allowing them to update accordingly.
+
+* Singleton Pattern: BLoC instances are often implemented as singletons to ensure there's only one instance of the BLoC throughout the application. This ensures that all parts of the application are working with the same state.
+
+* Repository Pattern: The repository pattern is used alongside BLoC to abstract the data layer from the business logic layer. Repositories provide an interface for fetching and storing data, shielding the BLoC from the details of data retrieval and allowing for easier switching between different data sources.
+
+* DAO (Data Access Object) Pattern: DAO pattern is often employed in conjunction with repositories to encapsulate the logic for accessing data from specific data sources, such as databases or network APIs.
+
 # Implemented features
 # Ethics video
