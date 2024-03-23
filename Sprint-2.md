@@ -68,4 +68,6 @@ In the context of BLoC (Business Logic Component) in Flutter, several design pat
 
 # Implemented features
 
+
+
 # Ethics video
