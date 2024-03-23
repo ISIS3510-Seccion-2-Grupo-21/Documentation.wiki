@@ -96,3 +96,5 @@ Here are all the features that have been implemented for our application:
 -	Crash Analytics Feature: This feature is focused in reporting all the malfunctions and errors that occur during the application’s operation and presenting this data in understandable visualizations so we, as developers, can understand the bugs that are happening and start working in possible solutions as soon as possible
 
 # Ethics video
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/s_latorre_uniandes_edu_co/ER75i0B_1ixKkyoQgPYZBsQBxx-Y1JzPwY5qjIMKXucE2w?e=KxsL9D
