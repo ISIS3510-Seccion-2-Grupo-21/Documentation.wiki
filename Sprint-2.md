@@ -71,9 +71,13 @@ In the context of BLoC (Business Logic Component) in Flutter, several design pat
 Here are all the features that have been implemented for our application:
 
 -	Authentication Feature: Users of the application are able to sign into the application with their very own credentials and keep all their user data within their account. This authentication process can be made both using a traditional ‘create an account’ method, or using an already created Microsoft account (preferably a institutional one).
+
 -	Campus Map Feature: Within the application, users have the possibility to access the map of the university campus (currently available for Universidad de Los Andes exclusively) and in it, it is possible to identify the common meeting points that have been defined in case of an emergency or evacuation.
+
 -	Chat Feature: Users of the app have access to a real time chat with student brigadiers in case of any kind of situation or emergency. The users can see who is the brigadier and how long it has been since they checked the chat to ensure a fast response. All the information disclosed via this chat is completely confidential and accessible by the user-brigadier parties only.
+
 -	Analytics Feature: The application is connected to an analytics service that allows us to monitor the activity of the users in the application; particularly, information regarding interaction time, recurrent users, average user retention etc. With this information we can understand if the application is being used or not, and make the necessary improvements to guarantee a satisfactory user experience.
+
 -	Crash Analytics Feature: This feature is focused in reporting all the malfunctions and errors that occur during the application’s operation and presenting this data in understandable visualizations so we, as developers, can understand the bugs that are happening and start working in possible solutions as soon as possible
 
 # Ethics video
