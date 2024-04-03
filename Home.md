@@ -23,7 +23,9 @@ In the following links you will find the deliverables:
 * [Micro Sprint 7](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/Micro-Sprint-7)
 * [Sprint 2](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/Sprint-2)
 
+
 ### Sprint 3:
+* [Sprint 3](https://github.com/ISIS3510-Seccion2-Grupo/Documentation/wiki/Sprint-3)
 
 ### Sprint 4:
 
