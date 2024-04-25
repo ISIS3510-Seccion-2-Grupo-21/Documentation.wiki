@@ -1,1 +1,49 @@
-Sprint 3
+# Implemented Business Questions
+Implemented 6 business questions (BQ). These questions are different from the BQs from the Sprint 2
+* Type 4: What are the most recurrent emergencies reported by the users in the last month?
+
+![imagen :D]()
+
+# List of implemented Functionalities
+* OnBoarding Screens
+* Log In
+* Register
+* Select Role
+* Select Profile Picture
+* Log In with Microsoft Account
+* Log Out
+* Map Location
+* Chat Implementation
+* Chat with AI
+* Shake for panic
+* 
+
+# Eventual Connectivity Solutions
+Our Connectivity Solutions are based on constantly communicating to the user about their connection. That way, the anti-patterns are avoided, as the user knows the state every time.
+## Flutter
+## Swift
+
+# Implemented Local Storage Strategies
+## Flutter
+## Swift
+
+# Implemented Multi-Threading Strategies
+## Flutter
+## Swift
+
+# Implemented Caching Strategies
+## Flutter
+## Swift
+
+# Repositories
+**Flutter:**
+* [Flutter Repository]()
+* [Flutter Backlog]()
+
+**Swift:**
+* [Swift Repository]()
+* [Swift Backlog]()
+
+# Ethics Component
+
+
