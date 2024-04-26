@@ -8,6 +8,11 @@ Implemented 6 business questions (BQ). These questions are different from the BQ
 
 <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/BQ%20type%202%20evidence.png" width="300"/> 
 
+* **Type 2:** Does the user receive any feedback from the application indicating whether the application is online or offline?
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Chat%20Online.png" width="200" height="400"/> 
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Chat%20Offline.png" width="200" height="400"/> 
+
+
 # List of implemented Functionalities
 * OnBoarding Screens
 * Sing up
