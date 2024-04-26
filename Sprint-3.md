@@ -37,12 +37,12 @@ Our Connectivity Solutions are based on constantly communicating to the user abo
 
 # Repositories
 **Flutter:**
-* [Flutter Repository]()
-* [Flutter Backlog]()
+* [Flutter Repository](https://github.com/ISIS3510-Seccion-2-Grupo-21/resq-flutter)
+* [Flutter Backlog](https://github.com/orgs/ISIS3510-Seccion-2-Grupo-21/projects/7)
 
 **Swift:**
-* [Swift Repository]()
-* [Swift Backlog]()
+* [Swift Repository](https://github.com/ISIS3510-Seccion-2-Grupo-21/ResQ-Swift)
+* [Swift Backlog](https://github.com/orgs/ISIS3510-Seccion-2-Grupo-21/projects/9)
 
 # Ethics Component
 
