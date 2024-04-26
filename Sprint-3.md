@@ -3,7 +3,7 @@ Implemented 6 business questions (BQ). These questions are different from the BQ
 * Type 4: What are the most recurrent emergencies reported by the users in the last month?
 ![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Word%20Cloud.png)
 * Type 2: How many brigadiers are available on the app to respond to emergencies reported via chat?
-![BQ2](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/BQ%20type%202%20evidence.png)
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/BQ%20type%202%20evidence.png" width="300"/> 
 
 # List of implemented Functionalities
 * OnBoarding Screens
