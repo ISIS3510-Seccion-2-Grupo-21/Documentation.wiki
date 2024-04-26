@@ -45,5 +45,5 @@ Our Connectivity Solutions are based on constantly communicating to the user abo
 * [Swift Backlog](https://github.com/orgs/ISIS3510-Seccion-2-Grupo-21/projects/9)
 
 # Ethics Component
-
+[Ethics Video]()
 
