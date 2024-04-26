@@ -2,7 +2,7 @@
 Implemented 6 business questions (BQ). These questions are different from the BQs from the Sprint 2
 * Type 4: What are the most recurrent emergencies reported by the users in the last month?
 
-![imagen :D]()
+![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Word%20Cloud.png)
 
 # List of implemented Functionalities
 * OnBoarding Screens
