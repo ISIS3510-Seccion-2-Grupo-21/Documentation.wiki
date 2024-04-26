@@ -6,6 +6,7 @@ Implemented 6 business questions (BQ). These questions are different from the BQ
 
 # List of implemented Functionalities
 * OnBoarding Screens
+* Sing up
 * Log In
 * Register
 * Select Role
@@ -14,9 +15,12 @@ Implemented 6 business questions (BQ). These questions are different from the BQ
 * Log Out
 * Map Location
 * Chat Implementation
+* Chat history
+* Sending images through chat from gallery or camera 
 * Chat with AI
+* Enable and disable alerts
 * Shake for panic
-* 
+
 
 # Eventual Connectivity Solutions
 Our Connectivity Solutions are based on constantly communicating to the user about their connection. That way, the anti-patterns are avoided, as the user knows the state every time.
