@@ -34,7 +34,7 @@ Our Connectivity Solutions are based on constantly communicating to the user abo
 # Implemented Local Storage Strategies
 ## Flutter
 ## Swift
-For the local Storage 
+We have decided to store the user profile information in local storage. This is because each new application launch requires this data, which persists over time. It is particularly crucial as logging in is necessary for using other features of the application. Therefore, it is ideal to have this data stored locally to mitigate cases where the application needs to be used offline. Additionally, the application is intended for only one user per device. Profile information will be saved privately, while the profile picture will be saved publicly in the device's library.
 
 # Implemented Multi-Threading Strategies
 ## Flutter
