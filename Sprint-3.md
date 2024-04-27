@@ -32,9 +32,15 @@ Implemented 6 business questions (BQ). These questions are different from the BQ
 
 
 # Eventual Connectivity Solutions
+
 Our Connectivity Solutions are based on constantly communicating to the user about their connection. That way, the anti-patterns are avoided, as the user knows the state every time.
 ## Flutter
 ## Swift
+In order to guarantee an optimal user experience, we have defined several sets of strategies to handle situations where the internet connection in the user’s device is lost:
+* We have restricted the use of features that obligatorily need to connect to the server to only usable when the device is connected to internet. This to ensure that in case the user has no internet and tries to make use of one of the internet-only features, the app does not fulfill the petition and avoids malfunctions or crashes.
+* We have created an asynchronous task that constantly checks the quality of the internet connection and informs the user with messages in multiple views whenever their connection is lost or unable to complete the requirements. This guarantees that the user always knows when they have internet, and thus know which features are not available in this state.
+* We have saved in the device’s temporal storage some important information of the app (information that is originally found in the servers). This way, the recent data will be saved in the device whenever a petition is successfully answered, and in case the internet connection is lost, the application can check for information available in the cache to ensure that, even if the data is not real-time, the user can make use of some of the features and views.
+
 
 # Implemented Local Storage Strategies
 ## Flutter
