@@ -55,7 +55,7 @@ We implement the network monitor in the application, allowing it to detect real-
 # Implemented Caching Strategies
 ## Flutter
 ## Swift
-
+Regarding the caching strategies, we have implemented two functionalities focused in enhancing the user experience and maintaining the application's usability during non optimal contexts. In first place, we have implemented the function to save the login credentials temporarly in the device (at the choice of the user), ensuring that the login process is fast and less tedious compared to having to manually input the credentials. The second feature is focused in maintaining the 'News' feature functional even when the internet connection is down. This is accomplished by saving in cache the most recent snapshot that has been succesfully retrieved from the server; this way, the user will always be able to see some recent news, even if they are not the real time data. Naturally, once the internet connection is reestablished, the application will bring those news to keep the user as updated as possible.
 # Repositories
 **Flutter:**
 * [Flutter Repository](https://github.com/ISIS3510-Seccion-2-Grupo-21/resq-flutter)
