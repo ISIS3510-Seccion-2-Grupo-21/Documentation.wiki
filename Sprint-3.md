@@ -66,5 +66,5 @@ Regarding the caching strategies, we have implemented two functionalities focuse
 * [Swift Backlog](https://github.com/orgs/ISIS3510-Seccion-2-Grupo-21/projects/9)
 
 # Ethics Component
-[Ethics Video]()
+[Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/s_latorre_uniandes_edu_co/EcO3U8bSTbNGnDyrDfKpYnIBLbaqdVIV73p-ZJR9LaNtSw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=N95nfB)
 
