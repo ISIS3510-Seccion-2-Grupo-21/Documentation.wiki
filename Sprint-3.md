@@ -86,6 +86,11 @@ We implement the network monitor in the application, allowing it to detect real-
 
 # Implemented Caching Strategies
 ## Flutter
+In our flutter application, the caching strategies are quite interesting. In the image below we can see the implementation of the profile photo for a user, that is shown before sent to a bucket in firebase Storage.
+
+ 
+While this doesn't involve traditional caching mechanisms like storing images in a dedicated cache manager, it does exhibit a form of state caching within the widget's local state `(_image)`. This technique efficiently manages the selected image data within the widget's scope, ensuring that changes are reflected promptly in the UI without the need for additional external caching mechanisms.
+
 ## Swift
 Regarding the caching strategies, we have implemented two functionalities focused in enhancing the user experience and maintaining the application's usability during non optimal contexts. In first place, we have implemented the function to save the login credentials temporarly in the device (at the choice of the user), ensuring that the login process is fast and less tedious compared to having to manually input the credentials. The second feature is focused in maintaining the 'News' feature functional even when the internet connection is down. This is accomplished by saving in cache the most recent snapshot that has been succesfully retrieved from the server; this way, the user will always be able to see some recent news, even if they are not the real time data. Naturally, once the internet connection is reestablished, the application will bring those news to keep the user as updated as possible.
 # Repositories
