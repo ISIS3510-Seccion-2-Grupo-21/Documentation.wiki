@@ -50,7 +50,7 @@ We have decided to store the user profile information in local storage. This is 
 # Implemented Multi-Threading Strategies
 ## Flutter
 ## Swift
-We implement the network monitor in the application, allowing it to detect real-time changes in the device's network connection. The NetworkMonitor class utilizes iOS's Network Framework to monitor the connection. When the connection state changes, the isConnected variable is updated, which can be observed by the application's views. A crucial aspect of this implementation is the use of multithreading: processing occurs on a background thread to avoid blocking the main thread, thus keeping the user interface responsive while monitoring the network.
+We implement the network monitor in the application, allowing it to detect real-time changes in the device's network connection. The NetworkMonitor class utilizes iOS's Network Framework to monitor the connection. When the connection state changes, the isConnected variable is updated, which can be observed by the application's views. A crucial aspect of this implementation is the use of multithreading, processing occurs on a background thread to avoid blocking the main thread, thus keeping the user interface responsive while monitoring the network.
 
 # Implemented Caching Strategies
 ## Flutter
