@@ -10,8 +10,10 @@ Implemented 6 business questions (BQ). These questions are different from the BQ
 
 * **Type 2:** Does the user receive any feedback from the application indicating whether the application is online or offline?
 <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Chat%20Online.png" width="200" height="400"/> 
-<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Chat%20Offline.png" width="200" height="400"/> 
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Chat%20Offline.png" width="200" height="400"/>
+ 
 * **Type 2:** What is the average number of active university brigade members using the application at different hours of the day?
+
 ![imagen](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/84109547/476522ad-854f-4225-88d3-6d50bc4d4cf7)
 
 
