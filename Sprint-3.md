@@ -17,9 +17,7 @@ Implemented 6 business questions (BQ). These questions are different from the BQ
 ![imagen](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/84109547/476522ad-854f-4225-88d3-6d50bc4d4cf7)
 
 * **Type 3:** How frequently are students utilizing the chat feature to communicate with the student brigade on a daily basis?
-
-![imagen](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/Sprint 3/image.png)
-
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/Sprint 3/image.png" width="200" height="400"/>
 
 # List of implemented Functionalities
 * OnBoarding Screens
