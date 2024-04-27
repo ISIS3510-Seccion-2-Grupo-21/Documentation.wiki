@@ -88,6 +88,7 @@ We implement the network monitor in the application, allowing it to detect real-
 ## Flutter
 In our flutter application, the caching strategies are quite interesting. In the image below we can see the implementation of the profile photo for a user, that is shown before sent to a bucket in firebase Storage.
 
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/caching.png" alt="Caching" width="770"/>
  
 While this doesn't involve traditional caching mechanisms like storing images in a dedicated cache manager, it does exhibit a form of state caching within the widget's local state `(_image)`. This technique efficiently manages the selected image data within the widget's scope, ensuring that changes are reflected promptly in the UI without the need for additional external caching mechanisms.
 
