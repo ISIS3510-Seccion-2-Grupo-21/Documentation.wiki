@@ -41,6 +41,19 @@ Implemented 6 business questions (BQ). These questions are different from the BQ
 
 Our Connectivity Solutions are based on constantly communicating to the user about their connection. That way, the anti-patterns are avoided, as the user knows the state every time.
 ## Flutter
+We implemented an eventual connectivity strategy using the `connectivity_plus` package to monitor and respond to changes in the device's network status. Upon initialization, the app immediately checks for internet connectivity and dynamically updates its UI based on the `_isConnected` state, which is updated in response to connectivity changes. If no internet connection is detected, a message indicating the absence of internet is displayed; otherwise, the app proceeds to the LoginProcess screen, assuming internet connectivity. Firebase services are initialized at the application's entry point `(main() method)`, preparing the app to interact with Firebase services like authentication. The resulting screen when there is not connection is the following.
+
+<div style="text-align: center;">
+    <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/No%20Connection%20Screen.png" alt="Eventual Connectivity Screen" width="200" />
+</div>
+
+This is the class implementation in dart. This is located into the `main.dart` file.
+
+<div style="text-align: center;">
+    <img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Checking%20for%20internet%20clas.png" alt="Eventual Connectivity code" width="770" />
+</div>
+
+
 ## Swift
 In order to guarantee an optimal user experience, we have defined several sets of strategies to handle situations where the internet connection in the user’s device is lost:
 * We have restricted the use of features that obligatorily need to connect to the server to only usable when the device is connected to internet. This to ensure that in case the user has no internet and tries to make use of one of the internet-only features, the app does not fulfill the petition and avoids malfunctions or crashes.
@@ -50,13 +63,26 @@ In order to guarantee an optimal user experience, we have defined several sets o
 
 # Implemented Local Storage Strategies
 ## Flutter
+We used the `shared_preferences` package is utilized to store and retrieve user credentials, specifically the email and password, locally. This allows the application to save user inputs securely on the device, enabling features like automatic sign-in or credential storage prompts. The `_loadSharedPreferences` function stores the email and password when the user chooses to save their credentials, while `_setSharePreferences` retrieves and populates the relevant fields if stored credentials are found.
+
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Shared%20preferences%20used%20when%20login.png" alt="Shared Preferences Usage" width="770">
+
 ## Swift
 We have decided to store the user profile information in local storage. This is because each new application launch requires this data, which persists over time. It is particularly crucial as logging in is necessary for using other features of the application. Therefore, it is ideal to have this data stored locally to mitigate cases where the application needs to be used offline. Additionally, the application is intended for only one user per device. Profile information will be saved privately, while the profile picture will be saved publicly in the device's library.
 
 # Implemented Multi-Threading Strategies
 ## Flutter
+In Flutter, multithreading is managed using Futures to handle asynchronous tasks efficiently without blocking the main UI thread. Since Flutter operates with a single-threaded UI model, executing time-consuming operations directly on the UI thread can lead to unresponsiveness. Futures in Dart represent asynchronous computations, allowing developers to initiate tasks like network requests or file I/O operations without stalling the UI. Dart's concurrency model uses isolates for parallel execution, where each isolate has its own memory heap, avoiding the complexities of shared memory multithreading. In the project we have multiple Future calls and implementations. However, the most used one is for the register, login and logout repository where we manage the connections
+
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Futures%20in%20flutter.png" alt="Futures user_repo" width="770">
+
+The code above is the interface for all of the functions in the `firebase_user_repo.dart` this is a repository that manages the connection to firebase for the user register, login and upload necesities. The code below is the Future implementation for the `SignIn` method.
+
+<img src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Future%20Examplo.png" alt="Sign in future" width="770">
+
 ## Swift
 We implement the network monitor in the application, allowing it to detect real-time changes in the device's network connection. The NetworkMonitor class utilizes iOS's Network Framework to monitor the connection. When the connection state changes, the isConnected variable is updated, which can be observed by the application's views. A crucial aspect of this implementation is the use of multithreading, processing occurs on a background thread to avoid blocking the main thread, thus keeping the user interface responsive while monitoring the network.
+
 
 # Implemented Caching Strategies
 ## Flutter
