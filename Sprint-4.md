@@ -14,6 +14,7 @@ In order to guarantee an optimal user experience, we have defined several sets o
 
 
 # Business Questions
+These are the business questions defined and implemented for Sprint 4
 * Type 2: Where is the las emergency reported?
 * Type 2: Where is the nearest emergency point from my location?
 * Type 3: What is the average time that takes a user to log into the application?
@@ -51,24 +52,24 @@ This is the code and profiling measures found after implementing the optimizatio
 As it is possible to appreciate, when implementing the micro optimization, the number of elements of 'UITraitCollection' (which are the ones created when defining a UI element) is significantly reduced both persistently and transient, thus resulting in a reduction of the allocated memory by around 0.7 Mib. This is because, instead of creating new objects everytime an UI element is asked for, the application recycles them whenever it is possible, saving considerable memory.
  
 # Implemented Features
-* OnBoarding Screens
-* Sign up
-* Reset password
-* Log In
-* Register
-* Select Role
-* Select Profile Picture
-* Log In with Microsoft Account
-* Log Out
-* Map Location
-* Chat Implementation
-* Chat history
-* Sending images through chat from gallery or camera 
-* Chat with AI
-* Enable and disable alerts
-* Shake for panic
-* Report MAAD Case
-* Newsletter stack and detail
+* OnBoarding Screens (Sprint 2)
+* Sign up (Sprint 2)
+* Reset password (Sprint 4)
+* Log In (Sprint 2)
+* Register (Sprint 2)
+* Select Role (Sprint 2)
+* Select Profile Picture (Sprint 3)
+* Log In with Microsoft Account (Sprint 3)
+* Log Out (Sprint 2)
+* Map Location (Sprint 3)
+* Chat Implementation (Sprint 3)
+* Chat history (Sprint 3)
+* Sending images through chat from gallery or camera (Sprint 4)
+* Chat with AI (Sprint 4)
+* Enable and disable alerts (Sprint 4)
+* Shake for panic (Sprint 3)
+* Report MAAD Case (Sprint 4)
+* Newsletter stack and detail (Sprint 4)
 
 # Ethics Video
 [Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/s_latorre_uniandes_edu_co/EQHQsDunXn1Ooe9XbVXQoUkBPYzoZYBgSWr3cMnyIMUs7A?e=Q0lkmG)
