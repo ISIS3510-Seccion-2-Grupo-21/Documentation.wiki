@@ -36,3 +36,4 @@ This is the code and profiling measures found after implementing the optimizatio
 * Newsletter stack
 
 # Ethics Video
+[Ethics Video](https://uniandes-my.sharepoint.com/:v:/r/personal/s_latorre_uniandes_edu_co/Documents/Ethics%20Video%204.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BY0o6i)
