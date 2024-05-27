@@ -36,13 +36,16 @@ By creating a reusable setMessageData function, the code avoids duplicating the 
 #### Before
 This is the code and profiling measures found before implementing the optimization
 ![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/OptimizationBAllocation.png)
+#### Profiling
 ![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/0b2ed072fb301b0b747e3eadf512b91564dd0ae2/Sprint%203/WhatsApp%20Image%202024-05-27%20at%202.48.15%20AM.jpeg)
 #### After
 This is the code and profiling measures found after implementing the optimization
 ![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/OptimizationAAllocation.png)
+##### Profiling
 ![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/0b2ed072fb301b0b747e3eadf512b91564dd0ae2/Sprint%203/WhatsApp%20Image%202024-05-27%20at%202.48.16%20AM.jpeg)
 
-
+As it is possible to appreciate, when implementing the micro optimization, the number of elements of 'UITraitCollection' (which are the ones created when defining a UI element) is significantly reduced both persistently and transient, thus resulting in a reduction of the allocated memory by around 0.7 Mib. This is because, instead of creating new objects everytime an UI element is asked for, the application recycles them whenever it is possible, saving considerable memory.
+ 
 # Implemented Features
 * OnBoarding Screens
 * Sign up
