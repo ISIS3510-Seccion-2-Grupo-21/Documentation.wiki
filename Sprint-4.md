@@ -3,8 +3,12 @@
 # Micro Optimizations 
 ## Flutter
 ## Swift
-
+### Allocation Optimization
+#### Before
 ![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/OptimizationBAllocation.png)
+#### After
+![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/OptimizationAAllocation.png)
+
 
 # Implemented Features
 * OnBoarding Screens
