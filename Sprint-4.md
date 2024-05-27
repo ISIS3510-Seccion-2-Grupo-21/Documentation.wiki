@@ -2,6 +2,14 @@
 
 The app distinguishes itself through its comprehensive integration and centralization of safety functionalities, providing a unified and dependable platform for efficient emergency communication, surpassing alternatives like WhatsApp or email commonly utilized for such purposes. While conventional messaging platforms offer fundamental communication channels, our app surpasses them by providing dedicated features specifically crafted for campus safety. Through consolidating all safety functions into a single app, we ensure students have convenient access to crucial tools, including reporting emergencies to the student brigade, filing MAAD cases, and receiving timely evacuation notifications. Emphasizing user-friendly design and reliability, our app offers an intuitive interface guiding users effortlessly through the reporting process, a departure from traditional platforms that lack specialized emergency features. By uniting all safety-related activities in one platform, our app improves coordination and response times, empowering university authorities and emergency responders to address incidents promptly. Whether reporting incidents, receiving real-time evacuation updates, or accessing vital safety information, our app emerges as a comprehensive solution prioritizing the safety and well-being of the university community.
 
+# Business Questions
+* Type 2: Where is the las emergency reported?
+* Type 2: Where is the nearest emergency point from my location?
+* Type 3: What is the average time that takes a user to log into the application?
+* Type 3: What os is used the most to report an emergency?
+* Type 4: How Many MAAD reports are doing the users per week?
+* type 4: What is the main cause of MAAD reports in the last month?
+
 # Micro Optimizations 
 ## Flutter
 ### Removing un used imports
