@@ -3,7 +3,8 @@
 # Micro Optimizations 
 ## Flutter
 ## Swift
-![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/Word%20Cloud.png)
+
+![imagen :D](https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/OptimizationBAllocation.png)
 
 # Implemented Features
 * OnBoarding Screens
