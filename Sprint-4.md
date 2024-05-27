@@ -9,6 +9,7 @@ The app distinguishes itself through its comprehensive integration and centraliz
 * Type 3: What os is used the most to report an emergency?
 * Type 4: How Many MAAD reports are doing the users per week?
 * type 4: What is the main cause of MAAD reports in the last month?
+<img width="1069" alt="image" src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/blob/master/Sprint%203/tipos%20de%20reportes%20MAAD.png">
 
 # Micro Optimizations 
 ## Flutter
