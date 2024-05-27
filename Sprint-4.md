@@ -33,5 +33,6 @@ This is the code and profiling measures found after implementing the optimizatio
 * Enable and disable alerts
 * Shake for panic
 * Report MAAD Case
+* Newsletter stack
 
 # Ethics Video
