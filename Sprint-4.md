@@ -32,5 +32,6 @@ This is the code and profiling measures found after implementing the optimizatio
 * Chat with AI
 * Enable and disable alerts
 * Shake for panic
+* Report MAAD Case
 
 # Ethics Video
