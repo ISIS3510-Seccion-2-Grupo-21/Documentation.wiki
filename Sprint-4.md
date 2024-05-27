@@ -4,6 +4,14 @@ The app distinguishes itself through its comprehensive integration and centraliz
 
 # Micro Optimizations 
 ## Flutter
+### Removing un used imports
+Removing unused imports a micro-optimization because, it doesn't significantly affect the runtime performance of the code. It mainly influences the compilation process and code readability. While it may slightly enhance compile-time efficiency by reducing unnecessary dependencies for the compiler to analyze, its primary advantage lies in improving code clarity and maintainability.
+Changes:
+<img width="1075" alt="image" src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/78159223/1740dc5f-79d9-4084-8e32-dad11da39973">
+<img width="1082" alt="image" src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/78159223/eb335fb7-edbe-40e6-a0c6-6c612443d091">
+<img width="1069" alt="image" src="https://github.com/ISIS3510-Seccion-2-Grupo-21/Documentation/assets/78159223/bb0dc349-74b7-43af-bb02-3240ee8470dd">
+
+
 ## Swift
 ### Allocation Optimization
 
